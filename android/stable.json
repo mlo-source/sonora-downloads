@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "schema": 1,
+    "channel": "stable",
+    "version": "1.5.4",
+    "build": 341,
+    "minimum": 0,
+    "notes": [
+      "Android und Windows prüfen neue Versionen über mlo-source/sonora-downloads. Zum Herunterladen brauchst du kein GitHub-Konto.",
+      "Sonora prüft beim Start und täglich, ob ein signiertes Update für Android oder Windows verfügbar ist.",
+      "Du kannst neue Versionen direkt herunterladen, auf Wunsch nur per WLAN. Die Installation bestätigst du selbst."
+    ],
+    "files": {
+      "android": {
+        "sha256": "93ee2518308d0ba435210a2f58bc48c68b84de483f4d22e9a7641989f7211d8e",
+        "bytes": 47090277
+      }
+    }
+  },
+  "signature": "TbxeMjd3OiKlUCl0hLxJAiFMzVILslVpYZBUvHnBUUIS17GkPZSSFGyjxqwqI220H+8U/P4uQSXcGlQLkaSwAQ=="
+}
