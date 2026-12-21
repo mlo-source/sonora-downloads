@@ -2,34 +2,34 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.6",
-    "build": 345,
+    "version": "1.5.7",
+    "build": 346,
     "minimum": 0,
     "notes": [
-      "Sonora prüft bei geöffneter App alle fünf Minuten auf neue Versionen und holt verpasste Prüfungen beim Zurückkehren nach.",
-      "Nach einem Verbindungsfehler versucht Sonora es erneut. Unter Version und Updates kannst du jederzeit selbst nachsehen.",
-      "Die Suche bevorzugt Originalsongs, fasst doppelte Treffer zusammen und zeigt weitere Titel pro Künstler."
+      "Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.",
+      "Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.",
+      "Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund."
     ],
     "files": {
       "windows": {
-        "sha256": "42a838152741f7a0ffaff0fd0e0e221e4c6b5723cebc76097e1f3ad1cfc8b1a8",
-        "bytes": 259840450,
+        "sha256": "fc14549052f8c4fcae9bd1738526e5cd5864ac67fe669d37830ce8be64bbde0d",
+        "bytes": 259841174,
         "update": {
           "payload": {
             "format": "sonora-update",
             "schema": 1,
             "dataSchema": 1,
             "platform": "windows-x64",
-            "version": "1.5.6",
-            "build": 345,
-            "file": "Sonora-1.5.6-345-windows-x64.zip",
-            "bytes": 259840450,
-            "sha256": "42a838152741f7a0ffaff0fd0e0e221e4c6b5723cebc76097e1f3ad1cfc8b1a8"
+            "version": "1.5.7",
+            "build": 346,
+            "file": "Sonora-1.5.7-346-windows-x64.zip",
+            "bytes": 259841174,
+            "sha256": "fc14549052f8c4fcae9bd1738526e5cd5864ac67fe669d37830ce8be64bbde0d"
           },
-          "signature": "EgEld4oBoMTiMOECCQDEalHm1b6+pq4x794wCuImF54q2HAR/+lMfl18eViH8p4QCrmQk1BMsfuE2AceVEHQDg=="
+          "signature": "j5WHShjrgeITDxOpYM4b3BDuKOxNYM3Q4I14+yULC1vdjrgBZvnaajbu+yTrfQw0U1Sj9cGiEXoI7ntF56MYAA=="
         }
       }
     }
   },
-  "signature": "yV4p4+XZsI+yDix8nB5YFZ1qUw1QQ/4Cc9Yve5wZqhVCh1j586I751yDG+gIce7uGXzszzEi+GZkUlpaGG42BQ=="
+  "signature": "gswRsOqe/CH2/QK1z9Pb0Jg1ly8yx9OKRvnOCzTx+i0icVwXZ8r9Fy5TkXC50u5XdGEnAQIolvNXZdRZrK0/BQ=="
 }
