@@ -3,19 +3,19 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.4",
-    "build": 341,
+    "build": 343,
     "minimum": 0,
     "notes": [
-      "Android und Windows prüfen neue Versionen über mlo-source/sonora-downloads. Zum Herunterladen brauchst du kein GitHub-Konto.",
-      "Sonora prüft beim Start und täglich, ob ein signiertes Update für Android oder Windows verfügbar ist.",
-      "Du kannst neue Versionen direkt herunterladen, auf Wunsch nur per WLAN. Die Installation bestätigst du selbst."
+      "Der Assistent erkennt Wünsche wie „Spiel mir alle Songs von Blok3 auf“ als Künstlerauswahl.",
+      "Bei ausgeschaltetem WLAN zeigt der Hörraum nur den Verbindungshinweis und prüft schneller erneut.",
+      "Die Diagnose zeigt fehlgeschlagene Downloads. Bei der Aktivierung kannst du freiwillig einen Anzeigenamen für die Codeverwaltung angeben."
     ],
     "files": {
       "android": {
-        "sha256": "93ee2518308d0ba435210a2f58bc48c68b84de483f4d22e9a7641989f7211d8e",
-        "bytes": 47090277
+        "sha256": "deec0dba4e3846a93d0dc8990cd8328d714e1cf6aebaddb90558148ecb0a07c1",
+        "bytes": 47090965
       }
     }
   },
-  "signature": "TbxeMjd3OiKlUCl0hLxJAiFMzVILslVpYZBUvHnBUUIS17GkPZSSFGyjxqwqI220H+8U/P4uQSXcGlQLkaSwAQ=="
+  "signature": "eHCMMsUTefE1tNM/RwvvuO7E5SJb8W0KWO7m0ccAcGiHzSuhq/57EAWmkPdGwO1ra/7aukKncEiE/0g+EqHoDA=="
 }
