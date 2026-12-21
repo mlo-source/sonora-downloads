@@ -2,34 +2,34 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.4",
-    "build": 343,
+    "version": "1.5.6",
+    "build": 345,
     "minimum": 0,
     "notes": [
-      "Der Assistent erkennt Wünsche wie „Spiel mir alle Songs von Blok3 auf“ als Künstlerauswahl.",
-      "Bei ausgeschaltetem WLAN zeigt der Hörraum nur den Verbindungshinweis und prüft schneller erneut.",
-      "Die Diagnose zeigt fehlgeschlagene Downloads. Bei der Aktivierung kannst du freiwillig einen Anzeigenamen für die Codeverwaltung angeben."
+      "Sonora prüft bei geöffneter App alle fünf Minuten auf neue Versionen und holt verpasste Prüfungen beim Zurückkehren nach.",
+      "Nach einem Verbindungsfehler versucht Sonora es erneut. Unter Version und Updates kannst du jederzeit selbst nachsehen.",
+      "Die Suche bevorzugt Originalsongs, fasst doppelte Treffer zusammen und zeigt weitere Titel pro Künstler."
     ],
     "files": {
       "windows": {
-        "sha256": "ccc1cd288266ba03bef469b8550eb9a7c011615283d1b9faa28392f2f9389bfa",
-        "bytes": 259838864,
+        "sha256": "42a838152741f7a0ffaff0fd0e0e221e4c6b5723cebc76097e1f3ad1cfc8b1a8",
+        "bytes": 259840450,
         "update": {
           "payload": {
             "format": "sonora-update",
             "schema": 1,
             "dataSchema": 1,
             "platform": "windows-x64",
-            "version": "1.5.4",
-            "build": 343,
-            "file": "Sonora-1.5.4-343-windows-x64.zip",
-            "bytes": 259838864,
-            "sha256": "ccc1cd288266ba03bef469b8550eb9a7c011615283d1b9faa28392f2f9389bfa"
+            "version": "1.5.6",
+            "build": 345,
+            "file": "Sonora-1.5.6-345-windows-x64.zip",
+            "bytes": 259840450,
+            "sha256": "42a838152741f7a0ffaff0fd0e0e221e4c6b5723cebc76097e1f3ad1cfc8b1a8"
           },
-          "signature": "cV3bKNNp6pA6mNZlR+EA/WlBTg7TVBkJDAl14nH5UVanC0R2+yd+QOI8m8WVldMcjrd3rbFe8GE/HXi8/xR9AA=="
+          "signature": "EgEld4oBoMTiMOECCQDEalHm1b6+pq4x794wCuImF54q2HAR/+lMfl18eViH8p4QCrmQk1BMsfuE2AceVEHQDg=="
         }
       }
     }
   },
-  "signature": "JpDO8mqSlzNxBlUCCcyn4Ycau05IO4vLu7+BChnA/y7639XpqtmpctT7rhtzwu/0Ib/UPElBxDOsLpJqDjiMBw=="
+  "signature": "yV4p4+XZsI+yDix8nB5YFZ1qUw1QQ/4Cc9Yve5wZqhVCh1j586I751yDG+gIce7uGXzszzEi+GZkUlpaGG42BQ=="
 }
