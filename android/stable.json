@@ -2,20 +2,21 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.6",
-    "build": 345,
+    "version": "1.5.7",
+    "build": 346,
     "minimum": 0,
     "notes": [
-      "Sonora prüft bei geöffneter App alle fünf Minuten auf neue Versionen und holt verpasste Prüfungen beim Zurückkehren nach.",
-      "Nach einem Verbindungsfehler versucht Sonora es erneut. Unter Version und Updates kannst du jederzeit selbst nachsehen.",
-      "Die Suche bevorzugt Originalsongs, fasst doppelte Treffer zusammen und zeigt weitere Titel pro Künstler."
+      "Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.",
+      "Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.",
+      "Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund."
     ],
     "files": {
       "android": {
-        "sha256": "b712961aab079f963728b40968eedc8c558479fb1831490c4b12cbc00383e226",
-        "bytes": 47093317
+        "sha256": "48accefe51f9a2ff0dafce5f1a3b91b7d204e60a59c3492ee504ce90a492697a",
+        "bytes": 47096573
       }
     }
   },
-  "signature": "P3MxGZGVPCUHbDuY4zbapNXBKS5CHevSyRcqQi9FBzt9VbmTswtLiD60sVePCJSkLppvnf+7LYuuAYhRPr5jAQ=="
+  "signature": "ucerHH2JVUTWNyX2XOa0KDFcCC/XLLclT2BFbjVohZHad0rG2kN0zQElyeBMVeN8gIpZYhzAJp5Zv0uWmzArBA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.7\",\"build\":346,\"minimum\":0,\"notes\":[\"Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.\",\"Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.\",\"Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund.\"],\"files\":{\"android\":{\"sha256\":\"48accefe51f9a2ff0dafce5f1a3b91b7d204e60a59c3492ee504ce90a492697a\",\"bytes\":47096573}}}"
 }
