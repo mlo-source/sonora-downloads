@@ -2,20 +2,20 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.4",
-    "build": 343,
+    "version": "1.5.5",
+    "build": 344,
     "minimum": 0,
     "notes": [
-      "Der Assistent erkennt Wünsche wie „Spiel mir alle Songs von Blok3 auf“ als Künstlerauswahl.",
-      "Bei ausgeschaltetem WLAN zeigt der Hörraum nur den Verbindungshinweis und prüft schneller erneut.",
-      "Die Diagnose zeigt fehlgeschlagene Downloads. Bei der Aktivierung kannst du freiwillig einen Anzeigenamen für die Codeverwaltung angeben."
+      "Die Suchfilter zeigen nur die gewählte Kategorie. Eigene Playlists findest du jetzt auch über die Künstler darin.",
+      "Originalsongs stehen weiter oben. Doppelte Treffer werden zusammengefasst, Liveversionen und Remixe bleiben wählbar.",
+      "Bei der Künstlersuche kannst du weitere Titel nachladen. Auf der Künstlerseite findest du auch Gastauftritte."
     ],
     "files": {
       "android": {
-        "sha256": "deec0dba4e3846a93d0dc8990cd8328d714e1cf6aebaddb90558148ecb0a07c1",
-        "bytes": 47090965
+        "sha256": "e1ce5a942bb925d8a08d2ed8fe2ef68933cc74d62e34348a32f04c6bdfb3a956",
+        "bytes": 47092993
       }
     }
   },
-  "signature": "eHCMMsUTefE1tNM/RwvvuO7E5SJb8W0KWO7m0ccAcGiHzSuhq/57EAWmkPdGwO1ra/7aukKncEiE/0g+EqHoDA=="
+  "signature": "5w3Iozl0PzqG4cO9ldNKjVqcmqpRD5vbg3R9ytTnzjpq62xGE7tvSW0Bwo06wbRRJjn/75oqynuALRKEbPF+BA=="
 }
