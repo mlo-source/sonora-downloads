@@ -2,20 +2,20 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.5",
-    "build": 344,
+    "version": "1.5.6",
+    "build": 345,
     "minimum": 0,
     "notes": [
-      "Die Suchfilter zeigen nur die gewählte Kategorie. Eigene Playlists findest du jetzt auch über die Künstler darin.",
-      "Originalsongs stehen weiter oben. Doppelte Treffer werden zusammengefasst, Liveversionen und Remixe bleiben wählbar.",
-      "Bei der Künstlersuche kannst du weitere Titel nachladen. Auf der Künstlerseite findest du auch Gastauftritte."
+      "Sonora prüft bei geöffneter App alle fünf Minuten auf neue Versionen und holt verpasste Prüfungen beim Zurückkehren nach.",
+      "Nach einem Verbindungsfehler versucht Sonora es erneut. Unter Version und Updates kannst du jederzeit selbst nachsehen.",
+      "Die Suche bevorzugt Originalsongs, fasst doppelte Treffer zusammen und zeigt weitere Titel pro Künstler."
     ],
     "files": {
       "android": {
-        "sha256": "e1ce5a942bb925d8a08d2ed8fe2ef68933cc74d62e34348a32f04c6bdfb3a956",
-        "bytes": 47092993
+        "sha256": "b712961aab079f963728b40968eedc8c558479fb1831490c4b12cbc00383e226",
+        "bytes": 47093317
       }
     }
   },
-  "signature": "5w3Iozl0PzqG4cO9ldNKjVqcmqpRD5vbg3R9ytTnzjpq62xGE7tvSW0Bwo06wbRRJjn/75oqynuALRKEbPF+BA=="
+  "signature": "P3MxGZGVPCUHbDuY4zbapNXBKS5CHevSyRcqQi9FBzt9VbmTswtLiD60sVePCJSkLppvnf+7LYuuAYhRPr5jAQ=="
 }
