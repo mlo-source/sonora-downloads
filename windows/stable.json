@@ -2,34 +2,34 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.7",
-    "build": 346,
+    "version": "1.5.8",
+    "build": 347,
     "minimum": 0,
     "notes": [
-      "Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.",
-      "Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.",
-      "Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund."
+      "Zum Anmelden brauchst du deinen festen, eindeutigen Benutzernamen und dein Passwort.",
+      "Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung sieht den aktuellen Anzeigenamen.",
+      "Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code."
     ],
     "files": {
       "windows": {
-        "sha256": "fc14549052f8c4fcae9bd1738526e5cd5864ac67fe669d37830ce8be64bbde0d",
-        "bytes": 259841174,
+        "sha256": "49a17a3be85222c9e61b0e1866cece0d0abb212765d27824e7f267d4ea740627",
+        "bytes": 259842676,
         "update": {
           "payload": {
             "format": "sonora-update",
             "schema": 1,
             "dataSchema": 1,
             "platform": "windows-x64",
-            "version": "1.5.7",
-            "build": 346,
-            "file": "Sonora-1.5.7-346-windows-x64.zip",
-            "bytes": 259841174,
-            "sha256": "fc14549052f8c4fcae9bd1738526e5cd5864ac67fe669d37830ce8be64bbde0d"
+            "version": "1.5.8",
+            "build": 347,
+            "file": "Sonora-1.5.8-347-windows-x64.zip",
+            "bytes": 259842676,
+            "sha256": "49a17a3be85222c9e61b0e1866cece0d0abb212765d27824e7f267d4ea740627"
           },
-          "signature": "j5WHShjrgeITDxOpYM4b3BDuKOxNYM3Q4I14+yULC1vdjrgBZvnaajbu+yTrfQw0U1Sj9cGiEXoI7ntF56MYAA=="
+          "signature": "FypKH1C5O9dz432GGaDLD+6y02qbFLrX5OK9LsZOEUYgqlOpfoLQFlgk8c/G3G638iH4fExyxScnbiugjaPMDA=="
         }
       }
     }
   },
-  "signature": "gswRsOqe/CH2/QK1z9Pb0Jg1ly8yx9OKRvnOCzTx+i0icVwXZ8r9Fy5TkXC50u5XdGEnAQIolvNXZdRZrK0/BQ=="
+  "signature": "YIlCT0CBtSKQvRRDp7AyI1IcO7RNfS0UdmGq05wZUcXm+crrGQoSvO6VPgyFyNtpg4JVwPsZA5MpikziRWQhDA=="
 }
