@@ -2,21 +2,21 @@
   "payload": {
     "schema": 1,
     "channel": "stable",
-    "version": "1.5.7",
-    "build": 346,
+    "version": "1.5.8",
+    "build": 347,
     "minimum": 0,
     "notes": [
-      "Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.",
-      "Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.",
-      "Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund."
+      "Zum Anmelden brauchst du deinen festen, eindeutigen Benutzernamen und dein Passwort.",
+      "Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung sieht den aktuellen Anzeigenamen.",
+      "Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code."
     ],
     "files": {
       "android": {
-        "sha256": "48accefe51f9a2ff0dafce5f1a3b91b7d204e60a59c3492ee504ce90a492697a",
-        "bytes": 47096573
+        "sha256": "68a50bba66d2f4ad06ea7689933ee8bb1a4a79e4ab50045fe73dbf63cccb8ba4",
+        "bytes": 47098637
       }
     }
   },
-  "signature": "ucerHH2JVUTWNyX2XOa0KDFcCC/XLLclT2BFbjVohZHad0rG2kN0zQElyeBMVeN8gIpZYhzAJp5Zv0uWmzArBA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.7\",\"build\":346,\"minimum\":0,\"notes\":[\"Bei geöffneter App meldet der Sonora-Server neue Versionen. Zusätzlich prüft Sonora beim Start, täglich und bei erneuter Internetverbindung.\",\"Ab Android 13 kann Sonora auch bei geschlossener App einmal täglich nach Updates sehen. Dafür müssen Benachrichtigungen erlaubt sein.\",\"Die Wunschbox und die Speicheranzeige für Playlists pausieren ihre Abfragen im Hintergrund.\"],\"files\":{\"android\":{\"sha256\":\"48accefe51f9a2ff0dafce5f1a3b91b7d204e60a59c3492ee504ce90a492697a\",\"bytes\":47096573}}}"
+  "signature": "sMvgALp+3nLuN1JeK/qAsxuxwhAl5wts4Z4ULotWayV+ncfLRhKmfFTM6v0YlTrcBLPrgxF+/SSHiS9XeQoyBQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":347,\"minimum\":0,\"notes\":[\"Zum Anmelden brauchst du deinen festen, eindeutigen Benutzernamen und dein Passwort.\",\"Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung sieht den aktuellen Anzeigenamen.\",\"Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code.\"],\"files\":{\"android\":{\"sha256\":\"68a50bba66d2f4ad06ea7689933ee8bb1a4a79e4ab50045fe73dbf63cccb8ba4\",\"bytes\":47098637}}}"
 }
