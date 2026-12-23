@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 347,
+    "build": 348,
     "minimum": 0,
     "notes": [
-      "Zum Anmelden brauchst du deinen festen, eindeutigen Benutzernamen und dein Passwort.",
-      "Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung sieht den aktuellen Anzeigenamen.",
+      "Im Player startet der Download mit einem Tipp. Die Qualität wählst du unter Einstellungen → Downloads → Downloadqualität.",
+      "Dein Benutzername bleibt eindeutig und fest. Zum Anmelden brauchst du ihn und dein Passwort. Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung zeigt den aktuellen Anzeigenamen.",
       "Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code."
     ],
     "files": {
       "android": {
-        "sha256": "68a50bba66d2f4ad06ea7689933ee8bb1a4a79e4ab50045fe73dbf63cccb8ba4",
-        "bytes": 47098637
+        "sha256": "1da3ed1e40a6665d8811fd30c6e3725c22a0e5fb1c075b877195e354dd7582c0",
+        "bytes": 47098929
       }
     }
   },
-  "signature": "sMvgALp+3nLuN1JeK/qAsxuxwhAl5wts4Z4ULotWayV+ncfLRhKmfFTM6v0YlTrcBLPrgxF+/SSHiS9XeQoyBQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":347,\"minimum\":0,\"notes\":[\"Zum Anmelden brauchst du deinen festen, eindeutigen Benutzernamen und dein Passwort.\",\"Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung sieht den aktuellen Anzeigenamen.\",\"Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code.\"],\"files\":{\"android\":{\"sha256\":\"68a50bba66d2f4ad06ea7689933ee8bb1a4a79e4ab50045fe73dbf63cccb8ba4\",\"bytes\":47098637}}}"
+  "signature": "8s0mAX0SkHKtLe+vgLuDjb7nsP8RgaWIEcWluDZDEoSUaH2MALCw3hjFEpn6dRjXS+Mi9TZmsoGMjUeOMos/AA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":348,\"minimum\":0,\"notes\":[\"Im Player startet der Download mit einem Tipp. Die Qualität wählst du unter Einstellungen → Downloads → Downloadqualität.\",\"Dein Benutzername bleibt eindeutig und fest. Zum Anmelden brauchst du ihn und dein Passwort. Deinen Anzeigenamen kannst du im Profil ändern. Mehrere Personen dürfen gleich heißen. Die Codeverwaltung zeigt den aktuellen Anzeigenamen.\",\"Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code.\"],\"files\":{\"android\":{\"sha256\":\"1da3ed1e40a6665d8811fd30c6e3725c22a0e5fb1c075b877195e354dd7582c0\",\"bytes\":47098929}}}"
 }
