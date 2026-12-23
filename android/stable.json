@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 349,
+    "build": 350,
     "minimum": 0,
     "notes": [
-      "Die Codeverwaltung zeigt deinen Anzeigenamen und deinen festen Benutzernamen zusammen an. Der Benutzername wird beim nächsten Online-Start deinem Konto zugeordnet.",
-      "Im Player startet der Download mit einem Tipp. Die Qualität wählst du unter Einstellungen → Downloads → Downloadqualität.",
-      "Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code."
+      "Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.",
+      "Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.",
+      "Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt."
     ],
     "files": {
       "android": {
-        "sha256": "32ba632d11843889887d8607a6c20ade86e33886eeffd70644f5cbf4ab196090",
-        "bytes": 47098969
+        "sha256": "988f6eb43c785df1764ae9115b11dfea3fee83bba93cb99af13582bd49c6e0e9",
+        "bytes": 47100433
       }
     }
   },
-  "signature": "C5wf9CM7NBFYieb0FLeb9IU2w1kVjrb2XgxhQJRAKAAhNeDxcPD2eLGrgGJNWLo5YneLhEqG7yNoLNhg5j2bDw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":349,\"minimum\":0,\"notes\":[\"Die Codeverwaltung zeigt deinen Anzeigenamen und deinen festen Benutzernamen zusammen an. Der Benutzername wird beim nächsten Online-Start deinem Konto zugeordnet.\",\"Im Player startet der Download mit einem Tipp. Die Qualität wählst du unter Einstellungen → Downloads → Downloadqualität.\",\"Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code.\"],\"files\":{\"android\":{\"sha256\":\"32ba632d11843889887d8607a6c20ade86e33886eeffd70644f5cbf4ab196090\",\"bytes\":47098969}}}"
+  "signature": "KuL4mFbd6GRwz4VAaqy0batW9MziAMqSKeCgQ1jYcnCNKueYVcn/M5mEOY1sUGRSOrucvFqOo2n2SU/g61u2Bg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":350,\"minimum\":0,\"notes\":[\"Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.\",\"Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.\",\"Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt.\"],\"files\":{\"android\":{\"sha256\":\"988f6eb43c785df1764ae9115b11dfea3fee83bba93cb99af13582bd49c6e0e9\",\"bytes\":47100433}}}"
 }
