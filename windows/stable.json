@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 349,
+    "build": 350,
     "minimum": 0,
     "notes": [
-      "Die Codeverwaltung zeigt deinen Anzeigenamen und deinen festen Benutzernamen zusammen an. Der Benutzername wird beim nächsten Online-Start deinem Konto zugeordnet.",
-      "Im Player startet der Download mit einem Tipp. Die Qualität wählst du unter Einstellungen → Downloads → Downloadqualität.",
-      "Fehlt dein Anzeigename, fragt Sonora einmal danach. Bereits aktivierte Konten brauchen keinen neuen Code."
+      "Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.",
+      "Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.",
+      "Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt."
     ],
     "files": {
       "windows": {
-        "sha256": "d49dd7a9545839f829f73cf2c244e1186fd0525234543dd7844f200a21819900",
-        "bytes": 259843010,
+        "sha256": "0b7629626963af9a585fa6a50104715fcea8e64f6a32a02a092c38f5e0e6fcd7",
+        "bytes": 259844463,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 349,
-            "file": "Sonora-1.5.8-349-windows-x64.zip",
-            "bytes": 259843010,
-            "sha256": "d49dd7a9545839f829f73cf2c244e1186fd0525234543dd7844f200a21819900"
+            "build": 350,
+            "file": "Sonora-1.5.8-350-windows-x64.zip",
+            "bytes": 259844463,
+            "sha256": "0b7629626963af9a585fa6a50104715fcea8e64f6a32a02a092c38f5e0e6fcd7"
           },
-          "signature": "5dzI2pPlc718S3bAAJz4flDvWrbmjfZ0PtJ+xzHEiHQdsEPur3ou/vNXLn5NkAYZMR/BA/yXSbmDDyrbo54rCw=="
+          "signature": "PkqMnJCxhlk2Z7Qyg/9rHpeM9bZE4c3dgZQBgmsr/m43TiR/05rvWxagV2yBkX09xx6be3mspiGSSPPGnOnECw=="
         }
       }
     }
   },
-  "signature": "Ag3Pknh3f/OJoXotHKjGj8yNjb5enq+gaofzCQOEc6/PdyPNuexWcwOLrv5nX35EI65hK7Bvg0DrdbEOXBEeDg=="
+  "signature": "2xSe9AxBKesZxw7EfE6QRCIAh9NsK6jbbtQPjTRsR/xxDOfrfCADMFYX55P9ZOOLRVhItXJ+SEUxfYZYxCCGDQ=="
 }
