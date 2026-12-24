@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 360,
+    "build": 362,
     "minimum": 0,
     "notes": [
-      "Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.",
-      "Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.",
-      "Aufgaben zu einem Termin plant Cortex jetzt immer davor."
+      "Cortex versteht viel mehr freie Sätze, auch mit falsch geschriebenen Künstlernamen: „Wir brauchen Milch“ oder „Zahnarzt auf Dienstag schieben“.",
+      "Fehlt etwas, fragt Cortex nach: „Wie lange soll der Timer laufen?“",
+      "Mehrere Wünsche in einem Satz, auch mit Listen, Terminen und Freunden."
     ],
     "files": {
       "android": {
-        "sha256": "5a1908886c22ad85d16020e66d2cf89a99fc40fb0a2dc3fca647e7abc8da304a",
-        "bytes": 47521923
+        "sha256": "0362c668ec0905fd367b555d375f020e784e122ec8d8246ac80aecd73c8593a9",
+        "bytes": 47581769
       }
     }
   },
-  "signature": "iOBV4RvZ8g+KDk/T3vB2M8dVgBBsGIrxLG++fxniMaLz9+QgknS0Dd+g7UXsIKvzkzZ/ZLz+gxogWybfd47eBg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":360,\"minimum\":0,\"notes\":[\"Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.\",\"Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.\",\"Aufgaben zu einem Termin plant Cortex jetzt immer davor.\"],\"files\":{\"android\":{\"sha256\":\"5a1908886c22ad85d16020e66d2cf89a99fc40fb0a2dc3fca647e7abc8da304a\",\"bytes\":47521923}}}"
+  "signature": "RFrBrp9o3VvW0pBTvH6S9WpD3nY3Go4mDymsffPlibcCXX0VuK0eQnYojQ3cxHvDnIEBDDhbyvImRRu88eKkCQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":362,\"minimum\":0,\"notes\":[\"Cortex versteht viel mehr freie Sätze, auch mit falsch geschriebenen Künstlernamen: „Wir brauchen Milch“ oder „Zahnarzt auf Dienstag schieben“.\",\"Fehlt etwas, fragt Cortex nach: „Wie lange soll der Timer laufen?“\",\"Mehrere Wünsche in einem Satz, auch mit Listen, Terminen und Freunden.\"],\"files\":{\"android\":{\"sha256\":\"0362c668ec0905fd367b555d375f020e784e122ec8d8246ac80aecd73c8593a9\",\"bytes\":47581769}}}"
 }
