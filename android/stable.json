@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 353,
+    "build": 354,
     "minimum": 0,
     "notes": [
-      "Sonora Space: Übersicht, Notizen und Kalender liegen jetzt nebeneinander.",
-      "Die Übersicht besteht aus Widgets, die du hinzufügen, verschieben und in der Größe ändern kannst.",
-      "Notizen speichern beim Schreiben von selbst. Neu sind ablenkungsfreies Schreiben, Aufzählungen sowie Playlist und Kalendertag an einer Notiz."
+      "Sonora Orbit: acht neue Widgetdesigns – Chronos Orbit, Chronos Horizon, Paper Ink, Focus Flow, Resonance, Eclipse, Ghost und Cinema.",
+      "Alle acht gibt es in Sonora Space und als Widget für den Android-Startbildschirm.",
+      "Farbe, Deckkraft, Eckenradius und Helligkeit stellst du je Widget ein, auf Wunsch mit den Farben des Covers."
     ],
     "files": {
       "android": {
-        "sha256": "3fe0d4efc409f8d75865ecfde42f5b387a398d7e8e7f2374daf6677a16191e4c",
-        "bytes": 47160079
+        "sha256": "5d2f8568654dc9544739e37a9ae442f00efc7f07453ac216c4b0db1baac971ea",
+        "bytes": 47388270
       }
     }
   },
-  "signature": "RwGrgDW+7ejFpT0Xj6eStd6s2FGNOyUNBpqoRPzyR2GaTcBipFhXELr7bh2MMYCkcIMURWW9T4chsxVmQgTUCA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":353,\"minimum\":0,\"notes\":[\"Sonora Space: Übersicht, Notizen und Kalender liegen jetzt nebeneinander.\",\"Die Übersicht besteht aus Widgets, die du hinzufügen, verschieben und in der Größe ändern kannst.\",\"Notizen speichern beim Schreiben von selbst. Neu sind ablenkungsfreies Schreiben, Aufzählungen sowie Playlist und Kalendertag an einer Notiz.\"],\"files\":{\"android\":{\"sha256\":\"3fe0d4efc409f8d75865ecfde42f5b387a398d7e8e7f2374daf6677a16191e4c\",\"bytes\":47160079}}}"
+  "signature": "np+RdCnWuzdZfTWiKRgKyhchCT0t177Jbs6POlUkF1xCHgeec0hTHcQmPhtLAdwBFamUJSXL326MZq6vXYnvAQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":354,\"minimum\":0,\"notes\":[\"Sonora Orbit: acht neue Widgetdesigns – Chronos Orbit, Chronos Horizon, Paper Ink, Focus Flow, Resonance, Eclipse, Ghost und Cinema.\",\"Alle acht gibt es in Sonora Space und als Widget für den Android-Startbildschirm.\",\"Farbe, Deckkraft, Eckenradius und Helligkeit stellst du je Widget ein, auf Wunsch mit den Farben des Covers.\"],\"files\":{\"android\":{\"sha256\":\"5d2f8568654dc9544739e37a9ae442f00efc7f07453ac216c4b0db1baac971ea\",\"bytes\":47388270}}}"
 }
