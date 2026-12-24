@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 356,
+    "build": 357,
     "minimum": 0,
     "notes": [
-      "Playlist-Import in vier Schritten, mit klarer Übersicht, was gefunden wurde und was fehlt.",
-      "Profilmenü: Gastmodus starten, Persönliches ausblenden und direkt zum Datenschutz.",
-      "Gelöschte Einträge im Hörverlauf verschwinden mit dem Intelligence-Abgleich auch auf deinen anderen Geräten."
+      "Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.",
+      "Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.",
+      "Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten."
     ],
     "files": {
       "android": {
-        "sha256": "eb74ad9cdbdf90a7cc62373534a6dcef3f46a252dbbab005ee8a50562c093b4e",
-        "bytes": 47448843
+        "sha256": "b7d6ac51ea9c830147131d5fc1a86c18dbc7f9e711cdfcea0c89aca199c7e1b0",
+        "bytes": 47468312
       }
     }
   },
-  "signature": "o5nNsvjYsd/y1kD3TOtkL4hVKE/XgDNbzd92yPZnHqrqbnYUYdwS3obzkvjPxFr+CM3yu2m1iG0TmSUxXY6SAQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":356,\"minimum\":0,\"notes\":[\"Playlist-Import in vier Schritten, mit klarer Übersicht, was gefunden wurde und was fehlt.\",\"Profilmenü: Gastmodus starten, Persönliches ausblenden und direkt zum Datenschutz.\",\"Gelöschte Einträge im Hörverlauf verschwinden mit dem Intelligence-Abgleich auch auf deinen anderen Geräten.\"],\"files\":{\"android\":{\"sha256\":\"eb74ad9cdbdf90a7cc62373534a6dcef3f46a252dbbab005ee8a50562c093b4e\",\"bytes\":47448843}}}"
+  "signature": "sbxGVqCRtYZirg5Cbq6DgZD/zXANeALgkjZn3hR/YUBkM316z5MHRTM4smv6/FkfWJI+ZaT2vbJGcddhjLiLDQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":357,\"minimum\":0,\"notes\":[\"Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.\",\"Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.\",\"Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten.\"],\"files\":{\"android\":{\"sha256\":\"b7d6ac51ea9c830147131d5fc1a86c18dbc7f9e711cdfcea0c89aca199c7e1b0\",\"bytes\":47468312}}}"
 }
