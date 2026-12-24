@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 362,
+    "build": 363,
     "minimum": 0,
     "notes": [
-      "Cortex versteht viel mehr freie Sätze, auch mit falsch geschriebenen Künstlernamen: „Wir brauchen Milch“ oder „Zahnarzt auf Dienstag schieben“.",
-      "Fehlt etwas, fragt Cortex nach: „Wie lange soll der Timer laufen?“",
-      "Mehrere Wünsche in einem Satz, auch mit Listen, Terminen und Freunden."
+      "Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.",
+      "Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.",
+      "PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter."
     ],
     "files": {
       "android": {
-        "sha256": "0362c668ec0905fd367b555d375f020e784e122ec8d8246ac80aecd73c8593a9",
-        "bytes": 47581769
+        "sha256": "769ac503dfb3d279308479c597c6629d9f1e510a2c5e5ec5c04533cae099df72",
+        "bytes": 47592465
       }
     }
   },
-  "signature": "RFrBrp9o3VvW0pBTvH6S9WpD3nY3Go4mDymsffPlibcCXX0VuK0eQnYojQ3cxHvDnIEBDDhbyvImRRu88eKkCQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":362,\"minimum\":0,\"notes\":[\"Cortex versteht viel mehr freie Sätze, auch mit falsch geschriebenen Künstlernamen: „Wir brauchen Milch“ oder „Zahnarzt auf Dienstag schieben“.\",\"Fehlt etwas, fragt Cortex nach: „Wie lange soll der Timer laufen?“\",\"Mehrere Wünsche in einem Satz, auch mit Listen, Terminen und Freunden.\"],\"files\":{\"android\":{\"sha256\":\"0362c668ec0905fd367b555d375f020e784e122ec8d8246ac80aecd73c8593a9\",\"bytes\":47581769}}}"
+  "signature": "R7Ls4axzU31Nh1K4ln8ZkNFY2W+BhMqLn6x0uddXEpZ5QX/8ErvR8k+ZvN9rnu9i0dx8fpKUcKREU0DgjtNeBg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":363,\"minimum\":0,\"notes\":[\"Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.\",\"Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.\",\"PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter.\"],\"files\":{\"android\":{\"sha256\":\"769ac503dfb3d279308479c597c6629d9f1e510a2c5e5ec5c04533cae099df72\",\"bytes\":47592465}}}"
 }
