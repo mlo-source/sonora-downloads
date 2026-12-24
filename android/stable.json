@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 359,
+    "build": 360,
     "minimum": 0,
     "notes": [
-      "Tippe im Chat eine Nachricht an und übernimm sie als Termin oder Aufgabe. Eingetragen wird nur, was du bestätigst.",
-      "Cortex zeigt Musiktipps, Vorlieben und eigene Abkürzungen aus deinen Nachrichten – nur wenn du es erlaubst, und nur aus deinen eigenen.",
-      "Der Assistent versteht mehr umschriebene Fragen und fragt nach: „Meinst du …?“"
+      "Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.",
+      "Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.",
+      "Aufgaben zu einem Termin plant Cortex jetzt immer davor."
     ],
     "files": {
       "android": {
-        "sha256": "dfb7b28856e1772318e94fc2ac848dc66fb8ab22bb30cbed46873ccf42f71fce",
-        "bytes": 47517341
+        "sha256": "5a1908886c22ad85d16020e66d2cf89a99fc40fb0a2dc3fca647e7abc8da304a",
+        "bytes": 47521923
       }
     }
   },
-  "signature": "3lwBhVCK/tW7eNWOJGbKnIwYh73k7RGI7Y+Fo+wfVKAVED8LD7G4ASn61Q6F2B2UjbN9VVV/u/dadZ88P3maDQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":359,\"minimum\":0,\"notes\":[\"Tippe im Chat eine Nachricht an und übernimm sie als Termin oder Aufgabe. Eingetragen wird nur, was du bestätigst.\",\"Cortex zeigt Musiktipps, Vorlieben und eigene Abkürzungen aus deinen Nachrichten – nur wenn du es erlaubst, und nur aus deinen eigenen.\",\"Der Assistent versteht mehr umschriebene Fragen und fragt nach: „Meinst du …?“\"],\"files\":{\"android\":{\"sha256\":\"dfb7b28856e1772318e94fc2ac848dc66fb8ab22bb30cbed46873ccf42f71fce\",\"bytes\":47517341}}}"
+  "signature": "iOBV4RvZ8g+KDk/T3vB2M8dVgBBsGIrxLG++fxniMaLz9+QgknS0Dd+g7UXsIKvzkzZ/ZLz+gxogWybfd47eBg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":360,\"minimum\":0,\"notes\":[\"Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.\",\"Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.\",\"Aufgaben zu einem Termin plant Cortex jetzt immer davor.\"],\"files\":{\"android\":{\"sha256\":\"5a1908886c22ad85d16020e66d2cf89a99fc40fb0a2dc3fca647e7abc8da304a\",\"bytes\":47521923}}}"
 }
