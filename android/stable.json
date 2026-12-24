@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 352,
+    "build": 353,
     "minimum": 0,
     "notes": [
-      "„Mehr“ ist jetzt deine persönliche Zentrale: Profil, Songs, Downloads, Favoriten und vier Schnellzugriffe auf einen Blick.",
-      "Die Einstellungen sind neu geordnet und lassen sich direkt in „Mehr“ durchsuchen. Am PC stehen alle Bereiche links daneben.",
-      "Looks und Akzentfarben siehst du zuerst in einer Vorschau. Erst „Look übernehmen“ ändert die App."
+      "Sonora Space: Übersicht, Notizen und Kalender liegen jetzt nebeneinander.",
+      "Die Übersicht besteht aus Widgets, die du hinzufügen, verschieben und in der Größe ändern kannst.",
+      "Notizen speichern beim Schreiben von selbst. Neu sind ablenkungsfreies Schreiben, Aufzählungen sowie Playlist und Kalendertag an einer Notiz."
     ],
     "files": {
       "android": {
-        "sha256": "eeabb63bc629a19ddad61682a97307c57da8d1b473d00b3a9309506ada2dfcc4",
-        "bytes": 47141371
+        "sha256": "3fe0d4efc409f8d75865ecfde42f5b387a398d7e8e7f2374daf6677a16191e4c",
+        "bytes": 47160079
       }
     }
   },
-  "signature": "BogYK37DQv2JDd/v8anFqqp/+2v4Ob3OT00Hpooax2PccbmrChsXSp8pIT9vesSLpMshUYwpjozO9lut27MMDw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":352,\"minimum\":0,\"notes\":[\"„Mehr“ ist jetzt deine persönliche Zentrale: Profil, Songs, Downloads, Favoriten und vier Schnellzugriffe auf einen Blick.\",\"Die Einstellungen sind neu geordnet und lassen sich direkt in „Mehr“ durchsuchen. Am PC stehen alle Bereiche links daneben.\",\"Looks und Akzentfarben siehst du zuerst in einer Vorschau. Erst „Look übernehmen“ ändert die App.\"],\"files\":{\"android\":{\"sha256\":\"eeabb63bc629a19ddad61682a97307c57da8d1b473d00b3a9309506ada2dfcc4\",\"bytes\":47141371}}}"
+  "signature": "RwGrgDW+7ejFpT0Xj6eStd6s2FGNOyUNBpqoRPzyR2GaTcBipFhXELr7bh2MMYCkcIMURWW9T4chsxVmQgTUCA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":353,\"minimum\":0,\"notes\":[\"Sonora Space: Übersicht, Notizen und Kalender liegen jetzt nebeneinander.\",\"Die Übersicht besteht aus Widgets, die du hinzufügen, verschieben und in der Größe ändern kannst.\",\"Notizen speichern beim Schreiben von selbst. Neu sind ablenkungsfreies Schreiben, Aufzählungen sowie Playlist und Kalendertag an einer Notiz.\"],\"files\":{\"android\":{\"sha256\":\"3fe0d4efc409f8d75865ecfde42f5b387a398d7e8e7f2374daf6677a16191e4c\",\"bytes\":47160079}}}"
 }
