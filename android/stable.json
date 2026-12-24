@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 357,
+    "build": 359,
     "minimum": 0,
     "notes": [
-      "Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.",
-      "Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.",
-      "Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten."
+      "Tippe im Chat eine Nachricht an und übernimm sie als Termin oder Aufgabe. Eingetragen wird nur, was du bestätigst.",
+      "Cortex zeigt Musiktipps, Vorlieben und eigene Abkürzungen aus deinen Nachrichten – nur wenn du es erlaubst, und nur aus deinen eigenen.",
+      "Der Assistent versteht mehr umschriebene Fragen und fragt nach: „Meinst du …?“"
     ],
     "files": {
       "android": {
-        "sha256": "b7d6ac51ea9c830147131d5fc1a86c18dbc7f9e711cdfcea0c89aca199c7e1b0",
-        "bytes": 47468312
+        "sha256": "dfb7b28856e1772318e94fc2ac848dc66fb8ab22bb30cbed46873ccf42f71fce",
+        "bytes": 47517341
       }
     }
   },
-  "signature": "sbxGVqCRtYZirg5Cbq6DgZD/zXANeALgkjZn3hR/YUBkM316z5MHRTM4smv6/FkfWJI+ZaT2vbJGcddhjLiLDQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":357,\"minimum\":0,\"notes\":[\"Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.\",\"Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.\",\"Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten.\"],\"files\":{\"android\":{\"sha256\":\"b7d6ac51ea9c830147131d5fc1a86c18dbc7f9e711cdfcea0c89aca199c7e1b0\",\"bytes\":47468312}}}"
+  "signature": "3lwBhVCK/tW7eNWOJGbKnIwYh73k7RGI7Y+Fo+wfVKAVED8LD7G4ASn61Q6F2B2UjbN9VVV/u/dadZ88P3maDQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":359,\"minimum\":0,\"notes\":[\"Tippe im Chat eine Nachricht an und übernimm sie als Termin oder Aufgabe. Eingetragen wird nur, was du bestätigst.\",\"Cortex zeigt Musiktipps, Vorlieben und eigene Abkürzungen aus deinen Nachrichten – nur wenn du es erlaubst, und nur aus deinen eigenen.\",\"Der Assistent versteht mehr umschriebene Fragen und fragt nach: „Meinst du …?“\"],\"files\":{\"android\":{\"sha256\":\"dfb7b28856e1772318e94fc2ac848dc66fb8ab22bb30cbed46873ccf42f71fce\",\"bytes\":47517341}}}"
 }
