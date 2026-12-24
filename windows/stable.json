@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 354,
+    "build": 357,
     "minimum": 0,
     "notes": [
-      "Sonora Orbit: acht neue Widgetdesigns – Chronos Orbit, Chronos Horizon, Paper Ink, Focus Flow, Resonance, Eclipse, Ghost und Cinema.",
-      "Alle acht gibt es in Sonora Space und als Widget für den Android-Startbildschirm.",
-      "Farbe, Deckkraft, Eckenradius und Helligkeit stellst du je Widget ein, auf Wunsch mit den Farben des Covers."
+      "Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.",
+      "Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.",
+      "Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten."
     ],
     "files": {
       "windows": {
-        "sha256": "3083cfcf661bf1d997e63a9bba54cfc1cfd064d4243bd1fd0b524eeb2db42e49",
-        "bytes": 259924111,
+        "sha256": "3ca5cb37e479573ce16e87b68477d0ec4d601e8a5c0ff3c8970e340185d22c83",
+        "bytes": 259990725,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 354,
-            "file": "Sonora-1.5.8-354-windows-x64.zip",
-            "bytes": 259924111,
-            "sha256": "3083cfcf661bf1d997e63a9bba54cfc1cfd064d4243bd1fd0b524eeb2db42e49"
+            "build": 357,
+            "file": "Sonora-1.5.8-357-windows-x64.zip",
+            "bytes": 259990725,
+            "sha256": "3ca5cb37e479573ce16e87b68477d0ec4d601e8a5c0ff3c8970e340185d22c83"
           },
-          "signature": "tZiulVrPiCmNQ635aAMKHf66q8Hi4Oh5cv6kZ/0VV5CH0hRCG+ak3HKKh0Q89iHzCS3pSTbg3Mb41Ij2rBZbCA=="
+          "signature": "gaY1qiXJsufDVYz3q1+jqAE5ihmDEdnIo0LBVqTL5ihIk5aZ4rH+TUvzwC/u9ssxjSu4x/c5Avs3+vYctcbjAQ=="
         }
       }
     }
   },
-  "signature": "AWkbhcYZb21hyzDfgMpqK/X8ez5B39UThebrrI8n3ttzMl5D0RGSEvm5+XwrkCErGG1lqcfVbBbfoUDexAW1Cw=="
+  "signature": "SS+izS4EZ1WSgR8/ArCRvoO2wJ5vqk14792Ost2v5w0c6kFWzMNIepAN55O9mYhXeLAAQDHpf424LdRr/ttMBA=="
 }
