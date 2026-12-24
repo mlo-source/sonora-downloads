@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 351,
+    "build": 352,
     "minimum": 0,
     "notes": [
-      "Die Startseite ist neu: eine Hauptkarte mit Musik für den Moment, Stimmungsfilter und sechs Sonora-Mixe – Signature, Discovery, Echo, Flow, Pulse und Offline.",
-      "Bibliothek und Playlists sind neu gestaltet, mit großen Covern und schnellem Zugriff auf Lieblingssongs und Downloads.",
-      "Die Farben richten sich überall nach deinem Theme oder deiner eigenen Akzentfarbe."
+      "„Mehr“ ist jetzt deine persönliche Zentrale: Profil, Songs, Downloads, Favoriten und vier Schnellzugriffe auf einen Blick.",
+      "Die Einstellungen sind neu geordnet und lassen sich direkt in „Mehr“ durchsuchen. Am PC stehen alle Bereiche links daneben.",
+      "Looks und Akzentfarben siehst du zuerst in einer Vorschau. Erst „Look übernehmen“ ändert die App."
     ],
     "files": {
       "android": {
-        "sha256": "5c815af7bbb282e65747bf18a3f59176a5b99d9b256fc51a4c22e7b27b0e5e94",
-        "bytes": 47127787
+        "sha256": "eeabb63bc629a19ddad61682a97307c57da8d1b473d00b3a9309506ada2dfcc4",
+        "bytes": 47141371
       }
     }
   },
-  "signature": "0npWLTi19JbgXQyCiGeitBzUwVkeIgA6w+VvmmBzcSVyHFRsSAYQcRMTlgJ76H6l3WzPfrNq00AllKSXcuxSAg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":351,\"minimum\":0,\"notes\":[\"Die Startseite ist neu: eine Hauptkarte mit Musik für den Moment, Stimmungsfilter und sechs Sonora-Mixe – Signature, Discovery, Echo, Flow, Pulse und Offline.\",\"Bibliothek und Playlists sind neu gestaltet, mit großen Covern und schnellem Zugriff auf Lieblingssongs und Downloads.\",\"Die Farben richten sich überall nach deinem Theme oder deiner eigenen Akzentfarbe.\"],\"files\":{\"android\":{\"sha256\":\"5c815af7bbb282e65747bf18a3f59176a5b99d9b256fc51a4c22e7b27b0e5e94\",\"bytes\":47127787}}}"
+  "signature": "BogYK37DQv2JDd/v8anFqqp/+2v4Ob3OT00Hpooax2PccbmrChsXSp8pIT9vesSLpMshUYwpjozO9lut27MMDw==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":352,\"minimum\":0,\"notes\":[\"„Mehr“ ist jetzt deine persönliche Zentrale: Profil, Songs, Downloads, Favoriten und vier Schnellzugriffe auf einen Blick.\",\"Die Einstellungen sind neu geordnet und lassen sich direkt in „Mehr“ durchsuchen. Am PC stehen alle Bereiche links daneben.\",\"Looks und Akzentfarben siehst du zuerst in einer Vorschau. Erst „Look übernehmen“ ändert die App.\"],\"files\":{\"android\":{\"sha256\":\"eeabb63bc629a19ddad61682a97307c57da8d1b473d00b3a9309506ada2dfcc4\",\"bytes\":47141371}}}"
 }
