@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 357,
+    "build": 360,
     "minimum": 0,
     "notes": [
-      "Neu im Musik-Kompass: Cortex zeigt, was Sonora über dich weiß und woher es stammt.",
-      "Vermutungen aus deinem Hören kannst du bestätigen, verneinen oder zurücknehmen.",
-      "Du entscheidest je Quelle, was Cortex lesen darf, und kannst es ganz ausschalten."
+      "Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.",
+      "Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.",
+      "Aufgaben zu einem Termin plant Cortex jetzt immer davor."
     ],
     "files": {
       "windows": {
-        "sha256": "3ca5cb37e479573ce16e87b68477d0ec4d601e8a5c0ff3c8970e340185d22c83",
-        "bytes": 259990725,
+        "sha256": "218d6e9ff12e4d07fcdb9d388f427ccc838b337141846531dd1104d46a35e347",
+        "bytes": 260044781,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 357,
-            "file": "Sonora-1.5.8-357-windows-x64.zip",
-            "bytes": 259990725,
-            "sha256": "3ca5cb37e479573ce16e87b68477d0ec4d601e8a5c0ff3c8970e340185d22c83"
+            "build": 360,
+            "file": "Sonora-1.5.8-360-windows-x64.zip",
+            "bytes": 260044781,
+            "sha256": "218d6e9ff12e4d07fcdb9d388f427ccc838b337141846531dd1104d46a35e347"
           },
-          "signature": "gaY1qiXJsufDVYz3q1+jqAE5ihmDEdnIo0LBVqTL5ihIk5aZ4rH+TUvzwC/u9ssxjSu4x/c5Avs3+vYctcbjAQ=="
+          "signature": "6yC3gpVl+e3nwNFGckrcTEVGZWkhDi52BtqQK7nrLZZKsb740RK7rejjm+yQDyYqQsj5UZRjXxYHOAjHf9iNDw=="
         }
       }
     }
   },
-  "signature": "SS+izS4EZ1WSgR8/ArCRvoO2wJ5vqk14792Ost2v5w0c6kFWzMNIepAN55O9mYhXeLAAQDHpf424LdRr/ttMBA=="
+  "signature": "ncKZCEDF+XFzvgbetPRvOY89zP/n/BuYVgw6NqJJA+bOQg/5woovT6/nQHu2IEffyj4ZQcoir7JNze5Y8BkPBg=="
 }
