@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 360,
+    "build": 363,
     "minimum": 0,
     "notes": [
-      "Klügeres Mischen: Derselbe Künstler kommt nicht mehr mehrmals direkt hintereinander, solange genug andere Songs da sind.",
-      "Sag „Erinnere mich morgen um 18 Uhr daran“ und Sonora weiß, welche Aufgabe oder welchen Termin du gerade meintest.",
-      "Aufgaben zu einem Termin plant Cortex jetzt immer davor."
+      "Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.",
+      "Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.",
+      "PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter."
     ],
     "files": {
       "windows": {
-        "sha256": "218d6e9ff12e4d07fcdb9d388f427ccc838b337141846531dd1104d46a35e347",
-        "bytes": 260044781,
+        "sha256": "565f14872281ef1f2ab21ef21e99f1caf54f996326a5b0d46e0fd1e5150f83e7",
+        "bytes": 260118254,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 360,
-            "file": "Sonora-1.5.8-360-windows-x64.zip",
-            "bytes": 260044781,
-            "sha256": "218d6e9ff12e4d07fcdb9d388f427ccc838b337141846531dd1104d46a35e347"
+            "build": 363,
+            "file": "Sonora-1.5.8-363-windows-x64.zip",
+            "bytes": 260118254,
+            "sha256": "565f14872281ef1f2ab21ef21e99f1caf54f996326a5b0d46e0fd1e5150f83e7"
           },
-          "signature": "6yC3gpVl+e3nwNFGckrcTEVGZWkhDi52BtqQK7nrLZZKsb740RK7rejjm+yQDyYqQsj5UZRjXxYHOAjHf9iNDw=="
+          "signature": "4S+BMPn2VECLaKmNsCl+DQYaulRPb/e9bJyoqc6eNEsuORL49l4SB5izOolmEZEIpd0/+r4VbNF3I7+4Mn6wCg=="
         }
       }
     }
   },
-  "signature": "ncKZCEDF+XFzvgbetPRvOY89zP/n/BuYVgw6NqJJA+bOQg/5woovT6/nQHu2IEffyj4ZQcoir7JNze5Y8BkPBg=="
+  "signature": "o6j0lzSHO9kh/hd7pEGRczOd+cuu40n9W0rBkHuoQrJUJkjIe5t/M94mTCpjCSBmlp0pT2GG4BXEY6UM7uvJAQ=="
 }
