@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 350,
+    "build": 351,
     "minimum": 0,
     "notes": [
-      "Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.",
-      "Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.",
-      "Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt."
+      "Die Startseite ist neu: eine Hauptkarte mit Musik für den Moment, Stimmungsfilter und sechs Sonora-Mixe – Signature, Discovery, Echo, Flow, Pulse und Offline.",
+      "Bibliothek und Playlists sind neu gestaltet, mit großen Covern und schnellem Zugriff auf Lieblingssongs und Downloads.",
+      "Die Farben richten sich überall nach deinem Theme oder deiner eigenen Akzentfarbe."
     ],
     "files": {
       "android": {
-        "sha256": "988f6eb43c785df1764ae9115b11dfea3fee83bba93cb99af13582bd49c6e0e9",
-        "bytes": 47100433
+        "sha256": "5c815af7bbb282e65747bf18a3f59176a5b99d9b256fc51a4c22e7b27b0e5e94",
+        "bytes": 47127787
       }
     }
   },
-  "signature": "KuL4mFbd6GRwz4VAaqy0batW9MziAMqSKeCgQ1jYcnCNKueYVcn/M5mEOY1sUGRSOrucvFqOo2n2SU/g61u2Bg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":350,\"minimum\":0,\"notes\":[\"Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.\",\"Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.\",\"Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt.\"],\"files\":{\"android\":{\"sha256\":\"988f6eb43c785df1764ae9115b11dfea3fee83bba93cb99af13582bd49c6e0e9\",\"bytes\":47100433}}}"
+  "signature": "0npWLTi19JbgXQyCiGeitBzUwVkeIgA6w+VvmmBzcSVyHFRsSAYQcRMTlgJ76H6l3WzPfrNq00AllKSXcuxSAg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":351,\"minimum\":0,\"notes\":[\"Die Startseite ist neu: eine Hauptkarte mit Musik für den Moment, Stimmungsfilter und sechs Sonora-Mixe – Signature, Discovery, Echo, Flow, Pulse und Offline.\",\"Bibliothek und Playlists sind neu gestaltet, mit großen Covern und schnellem Zugriff auf Lieblingssongs und Downloads.\",\"Die Farben richten sich überall nach deinem Theme oder deiner eigenen Akzentfarbe.\"],\"files\":{\"android\":{\"sha256\":\"5c815af7bbb282e65747bf18a3f59176a5b99d9b256fc51a4c22e7b27b0e5e94\",\"bytes\":47127787}}}"
 }
