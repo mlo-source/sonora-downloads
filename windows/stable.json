@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 352,
+    "build": 353,
     "minimum": 0,
     "notes": [
-      "„Mehr“ ist jetzt deine persönliche Zentrale: Profil, Songs, Downloads, Favoriten und vier Schnellzugriffe auf einen Blick.",
-      "Die Einstellungen sind neu geordnet und lassen sich direkt in „Mehr“ durchsuchen. Am PC stehen alle Bereiche links daneben.",
-      "Looks und Akzentfarben siehst du zuerst in einer Vorschau. Erst „Look übernehmen“ ändert die App."
+      "Sonora Space: Übersicht, Notizen und Kalender liegen jetzt nebeneinander.",
+      "Die Übersicht besteht aus Widgets, die du hinzufügen, verschieben und in der Größe ändern kannst.",
+      "Notizen speichern beim Schreiben von selbst. Neu sind ablenkungsfreies Schreiben, Aufzählungen sowie Playlist und Kalendertag an einer Notiz."
     ],
     "files": {
       "windows": {
-        "sha256": "64e9ac09a58c404b7f9364898ad5828df40d914f6e618199af7ac29965eec76b",
-        "bytes": 259886185,
+        "sha256": "ee54b74da9a4216e8f16e2828c05f5aa2d7bae9c4edfb60ccb0e281627c25da9",
+        "bytes": 259905379,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 352,
-            "file": "Sonora-1.5.8-352-windows-x64.zip",
-            "bytes": 259886185,
-            "sha256": "64e9ac09a58c404b7f9364898ad5828df40d914f6e618199af7ac29965eec76b"
+            "build": 353,
+            "file": "Sonora-1.5.8-353-windows-x64.zip",
+            "bytes": 259905379,
+            "sha256": "ee54b74da9a4216e8f16e2828c05f5aa2d7bae9c4edfb60ccb0e281627c25da9"
           },
-          "signature": "4M5A9Mk2XLaOEBGy/TfNovNlLl4kWiUpst4im1ZJAHvId7F5gLx3g6afpAYAAg8+b00/t09GegJtLd0ReABvAw=="
+          "signature": "Be0pWobvZNEI03nRLo/eOKHCcCupCB36YnDQ/Xp/hz+LowvXgjH4K6hcGPKD9pZSdFX3JMmhUcfhhr+Y+wFUBQ=="
         }
       }
     }
   },
-  "signature": "Id3dU1KSr0I9YREWETZSvpeAvQyvdrgaCRt6fM8dKjvE4l3ekaZ7QRVmYF5033U2+RTdnpkS+273JvIN5EinCw=="
+  "signature": "zryJSHXX4e7fCPpE5X2rmH885dUji0o2nTqU+oj+pTE5mWWY7bzWcElnj3G6Ano/YUGjZsITEp9dAoc22dxWBw=="
 }
