@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 350,
+    "build": 351,
     "minimum": 0,
     "notes": [
-      "Die neue Suche zeigt das beste Ergebnis, kompakte Songlisten und Cover für Alben und Playlists.",
-      "Mit „Lokal“ findest du Musik auf deinem Gerät und heruntergeladene Songs.",
-      "Die Suche erkennt mehr Schreibvarianten und Künstlerkombinationen. Unterschiedliche Aufnahmen bleiben getrennt."
+      "Die Startseite ist neu: eine Hauptkarte mit Musik für den Moment, Stimmungsfilter und sechs Sonora-Mixe – Signature, Discovery, Echo, Flow, Pulse und Offline.",
+      "Bibliothek und Playlists sind neu gestaltet, mit großen Covern und schnellem Zugriff auf Lieblingssongs und Downloads.",
+      "Die Farben richten sich überall nach deinem Theme oder deiner eigenen Akzentfarbe."
     ],
     "files": {
       "windows": {
-        "sha256": "0b7629626963af9a585fa6a50104715fcea8e64f6a32a02a092c38f5e0e6fcd7",
-        "bytes": 259844463,
+        "sha256": "cb619f14e5b72ccc31d0994990f10031a059d22931716f185cbe9563a258ef9d",
+        "bytes": 259872664,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 350,
-            "file": "Sonora-1.5.8-350-windows-x64.zip",
-            "bytes": 259844463,
-            "sha256": "0b7629626963af9a585fa6a50104715fcea8e64f6a32a02a092c38f5e0e6fcd7"
+            "build": 351,
+            "file": "Sonora-1.5.8-351-windows-x64.zip",
+            "bytes": 259872664,
+            "sha256": "cb619f14e5b72ccc31d0994990f10031a059d22931716f185cbe9563a258ef9d"
           },
-          "signature": "PkqMnJCxhlk2Z7Qyg/9rHpeM9bZE4c3dgZQBgmsr/m43TiR/05rvWxagV2yBkX09xx6be3mspiGSSPPGnOnECw=="
+          "signature": "p9d2qZZWEvgnhLywtNwD1jAVXR59PiEhe8aNJqOUuCAkqAXLaxQdE/4eGGFEPfMS5GMa01xbkfN+JdB4kgbODA=="
         }
       }
     }
   },
-  "signature": "2xSe9AxBKesZxw7EfE6QRCIAh9NsK6jbbtQPjTRsR/xxDOfrfCADMFYX55P9ZOOLRVhItXJ+SEUxfYZYxCCGDQ=="
+  "signature": "+rL3Hq6ovLdWPxVeERqqgSnqh9rnHxt/ZY2KscR5pQQ/t29ahIB22M0Jz87LiJxwSQFGk5RTpNPqURt7VWWgBw=="
 }
