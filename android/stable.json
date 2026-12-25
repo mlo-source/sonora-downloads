@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 366,
+    "build": 374,
     "minimum": 0,
     "notes": [
-      "Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.",
-      "Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.",
-      "Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an."
+      "Deine Adresse für Freunde gehört jetzt nachweislich dir. Besetzt sie jemand, während du offline bist, bekommst du sie beim nächsten Start zurück.",
+      "Sonora lädt beim Start weniger. Geräte-Seite und gemeinsames Video kommen erst, wenn du sie brauchst.",
+      "Du kannst dein Sonora-Konto jetzt selbst löschen: Konto & Sicherheit, dann „Konto löschen“."
     ],
     "files": {
       "android": {
-        "sha256": "5d7aa79dbb6b219ccc5621d4df9ba2a8dca6d334210a647984fd1bff69f8ec62",
-        "bytes": 47682928
+        "sha256": "707c5bc92d941bf465eed67ef8e6db0a4c16ff6cb825c965f2f798f5cd7b0f8e",
+        "bytes": 47787411
       }
     }
   },
-  "signature": "YQ3E85FbkiVRR72ptqmx1XC8NMuRLr/BKDlbSisdkqf3VYxhBkksPMRpEoG5GO9UnOqBzUka+M2BKjBddza1DA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":366,\"minimum\":0,\"notes\":[\"Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.\",\"Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.\",\"Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an.\"],\"files\":{\"android\":{\"sha256\":\"5d7aa79dbb6b219ccc5621d4df9ba2a8dca6d334210a647984fd1bff69f8ec62\",\"bytes\":47682928}}}"
+  "signature": "ZgYmnSnf1s5sy07RJAua2VCJkjvlCLh982cY1lOiXkMWiHsWPlrImi9VHbmAmewqiqfWrmD+FO9TOpA/obGQBg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":374,\"minimum\":0,\"notes\":[\"Deine Adresse für Freunde gehört jetzt nachweislich dir. Besetzt sie jemand, während du offline bist, bekommst du sie beim nächsten Start zurück.\",\"Sonora lädt beim Start weniger. Geräte-Seite und gemeinsames Video kommen erst, wenn du sie brauchst.\",\"Du kannst dein Sonora-Konto jetzt selbst löschen: Konto & Sicherheit, dann „Konto löschen“.\"],\"files\":{\"android\":{\"sha256\":\"707c5bc92d941bf465eed67ef8e6db0a4c16ff6cb825c965f2f798f5cd7b0f8e\",\"bytes\":47787411}}}"
 }
