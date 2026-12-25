@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 366,
+    "build": 374,
     "minimum": 0,
     "notes": [
-      "Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.",
-      "Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.",
-      "Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an."
+      "Deine Adresse für Freunde gehört jetzt nachweislich dir. Besetzt sie jemand, während du offline bist, bekommst du sie beim nächsten Start zurück.",
+      "Sonora lädt beim Start weniger. Geräte-Seite und gemeinsames Video kommen erst, wenn du sie brauchst.",
+      "Du kannst dein Sonora-Konto jetzt selbst löschen: Konto & Sicherheit, dann „Konto löschen“."
     ],
     "files": {
       "windows": {
-        "sha256": "1a222f91872759210bae26531a079c29f2ae69e04f630fbee09f42245a689e21",
-        "bytes": 260283356,
+        "sha256": "91666e49ff627f52f02cc48fd9ed0863543bd0804a47a2666d4ef6cef11b4fd4",
+        "bytes": 260388933,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 366,
-            "file": "Sonora-1.5.8-366-windows-x64.zip",
-            "bytes": 260283356,
-            "sha256": "1a222f91872759210bae26531a079c29f2ae69e04f630fbee09f42245a689e21"
+            "build": 374,
+            "file": "Sonora-1.5.8-374-windows-x64.zip",
+            "bytes": 260388933,
+            "sha256": "91666e49ff627f52f02cc48fd9ed0863543bd0804a47a2666d4ef6cef11b4fd4"
           },
-          "signature": "rjw+rLIMTQXR5aS6ycIs7AX2ZrOkG4Mz6m6Jss9C3zS2cFndUsrz34pmC0WuzF8ioHCgxQyQWi3uV5lc1yaPCQ=="
+          "signature": "K3eNDRHIVTsRPuKukexw6/Dat9flfNJVtqwVgqxyyCk3jFG6hOYRAhsPrzuFimnHDHgpONdjEdStV9NsIRkmAg=="
         }
       }
     }
   },
-  "signature": "SvbcllKa7kcz9v1XLzKfE/5OmOzo6eyIcgaTfPEj+pZDIFrVikWyR1LYr72LtCoS80cHi25/zYhFQ4JINySyAw=="
+  "signature": "NfE2u31tlQhDXeCxVY7YJIDdzUh9wZ17V9thtu6JcqTQzWfo+3UlZsAY3YH8M9VXNWO/3hVJ7Wm9yh1MmU7YBQ=="
 }
