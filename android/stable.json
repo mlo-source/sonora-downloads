@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 363,
+    "build": 366,
     "minimum": 0,
     "notes": [
-      "Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.",
-      "Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.",
-      "PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter."
+      "Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.",
+      "Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.",
+      "Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an."
     ],
     "files": {
       "android": {
-        "sha256": "769ac503dfb3d279308479c597c6629d9f1e510a2c5e5ec5c04533cae099df72",
-        "bytes": 47592465
+        "sha256": "5d7aa79dbb6b219ccc5621d4df9ba2a8dca6d334210a647984fd1bff69f8ec62",
+        "bytes": 47682928
       }
     }
   },
-  "signature": "R7Ls4axzU31Nh1K4ln8ZkNFY2W+BhMqLn6x0uddXEpZ5QX/8ErvR8k+ZvN9rnu9i0dx8fpKUcKREU0DgjtNeBg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":363,\"minimum\":0,\"notes\":[\"Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.\",\"Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.\",\"PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter.\"],\"files\":{\"android\":{\"sha256\":\"769ac503dfb3d279308479c597c6629d9f1e510a2c5e5ec5c04533cae099df72\",\"bytes\":47592465}}}"
+  "signature": "YQ3E85FbkiVRR72ptqmx1XC8NMuRLr/BKDlbSisdkqf3VYxhBkksPMRpEoG5GO9UnOqBzUka+M2BKjBddza1DA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":366,\"minimum\":0,\"notes\":[\"Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.\",\"Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.\",\"Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an.\"],\"files\":{\"android\":{\"sha256\":\"5d7aa79dbb6b219ccc5621d4df9ba2a8dca6d334210a647984fd1bff69f8ec62\",\"bytes\":47682928}}}"
 }
