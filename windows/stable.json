@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 363,
+    "build": 366,
     "minimum": 0,
     "notes": [
-      "Der Kontoabgleich zwischen Handy und PC scheitert nicht mehr an „Ungültige Wiedergabezähler“.",
-      "Musikblume auf Handy und PC neu gestaltet: Blätter mit Tiefe, Cover in der Mitte, passend zu deiner Farbe.",
-      "PC-Blüte mit Titel, Zeitleiste, Herz, Lautstärke, Zufall und Wiederholen. Klicks daneben gehen an das Programm dahinter."
+      "Die Musikblume auf dem Handy dreht sich jetzt, solange Musik läuft, und bleibt bei Pause ohne Sprung stehen. Auch die Blüte oben in der App dreht sich mit der Musik.",
+      "Neu in Audio & Wiedergabe: Lautstärke bis 200 %, mit Schutz gegen Kratzen. Standard ist aus.",
+      "Mit dem Verstärker hebt der Lautstärkeausgleich auch leise Lieder an."
     ],
     "files": {
       "windows": {
-        "sha256": "565f14872281ef1f2ab21ef21e99f1caf54f996326a5b0d46e0fd1e5150f83e7",
-        "bytes": 260118254,
+        "sha256": "1a222f91872759210bae26531a079c29f2ae69e04f630fbee09f42245a689e21",
+        "bytes": 260283356,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 363,
-            "file": "Sonora-1.5.8-363-windows-x64.zip",
-            "bytes": 260118254,
-            "sha256": "565f14872281ef1f2ab21ef21e99f1caf54f996326a5b0d46e0fd1e5150f83e7"
+            "build": 366,
+            "file": "Sonora-1.5.8-366-windows-x64.zip",
+            "bytes": 260283356,
+            "sha256": "1a222f91872759210bae26531a079c29f2ae69e04f630fbee09f42245a689e21"
           },
-          "signature": "4S+BMPn2VECLaKmNsCl+DQYaulRPb/e9bJyoqc6eNEsuORL49l4SB5izOolmEZEIpd0/+r4VbNF3I7+4Mn6wCg=="
+          "signature": "rjw+rLIMTQXR5aS6ycIs7AX2ZrOkG4Mz6m6Jss9C3zS2cFndUsrz34pmC0WuzF8ioHCgxQyQWi3uV5lc1yaPCQ=="
         }
       }
     }
   },
-  "signature": "o6j0lzSHO9kh/hd7pEGRczOd+cuu40n9W0rBkHuoQrJUJkjIe5t/M94mTCpjCSBmlp0pT2GG4BXEY6UM7uvJAQ=="
+  "signature": "SvbcllKa7kcz9v1XLzKfE/5OmOzo6eyIcgaTfPEj+pZDIFrVikWyR1LYr72LtCoS80cHi25/zYhFQ4JINySyAw=="
 }
