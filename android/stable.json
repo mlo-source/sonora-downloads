@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 374,
+    "build": 377,
     "minimum": 0,
     "notes": [
-      "Deine Adresse für Freunde gehört jetzt nachweislich dir. Besetzt sie jemand, während du offline bist, bekommst du sie beim nächsten Start zurück.",
-      "Sonora lädt beim Start weniger. Geräte-Seite und gemeinsames Video kommen erst, wenn du sie brauchst.",
-      "Du kannst dein Sonora-Konto jetzt selbst löschen: Konto & Sicherheit, dann „Konto löschen“."
+      "Hinweise und Fenster, die sich nach einer Auswahl schließen, blenden jetzt weich aus.",
+      "Fehlermeldungen am PC sind verständlicher.",
+      "Weniger Ballast beim Start und kürzere Pause beim Wischen."
     ],
     "files": {
       "android": {
-        "sha256": "707c5bc92d941bf465eed67ef8e6db0a4c16ff6cb825c965f2f798f5cd7b0f8e",
-        "bytes": 47787411
+        "sha256": "69175f10ac67c03cfce9b29002ee44a8d3d3856058453d5aef7baf46adf57faf",
+        "bytes": 47785691
       }
     }
   },
-  "signature": "ZgYmnSnf1s5sy07RJAua2VCJkjvlCLh982cY1lOiXkMWiHsWPlrImi9VHbmAmewqiqfWrmD+FO9TOpA/obGQBg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":374,\"minimum\":0,\"notes\":[\"Deine Adresse für Freunde gehört jetzt nachweislich dir. Besetzt sie jemand, während du offline bist, bekommst du sie beim nächsten Start zurück.\",\"Sonora lädt beim Start weniger. Geräte-Seite und gemeinsames Video kommen erst, wenn du sie brauchst.\",\"Du kannst dein Sonora-Konto jetzt selbst löschen: Konto & Sicherheit, dann „Konto löschen“.\"],\"files\":{\"android\":{\"sha256\":\"707c5bc92d941bf465eed67ef8e6db0a4c16ff6cb825c965f2f798f5cd7b0f8e\",\"bytes\":47787411}}}"
+  "signature": "NgfZ8zGjlfh7T55AE2SUe43GO6tfXSSW/hM8tL80yX3ksGyt2l876EqBKsk+nuhzF+UgpjHjM4hVMV/BJr6FBA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":377,\"minimum\":0,\"notes\":[\"Hinweise und Fenster, die sich nach einer Auswahl schließen, blenden jetzt weich aus.\",\"Fehlermeldungen am PC sind verständlicher.\",\"Weniger Ballast beim Start und kürzere Pause beim Wischen.\"],\"files\":{\"android\":{\"sha256\":\"69175f10ac67c03cfce9b29002ee44a8d3d3856058453d5aef7baf46adf57faf\",\"bytes\":47785691}}}"
 }
