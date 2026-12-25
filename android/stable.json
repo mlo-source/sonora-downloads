@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 377,
+    "build": 380,
     "minimum": 0,
     "notes": [
-      "Hinweise und Fenster, die sich nach einer Auswahl schließen, blenden jetzt weich aus.",
-      "Fehlermeldungen am PC sind verständlicher.",
-      "Weniger Ballast beim Start und kürzere Pause beim Wischen."
+      "Neu am PC: Statt der Musikblume kann eine Katze über deinen Bildschirm laufen und die Musik steuern. Du findest sie in den Einstellungen unter „Begleiter am PC“.",
+      "Cortex ist das Gehirn der Katze: Sie sagt dir Termine, sucht Musik aus und antwortet als Sprechblase.",
+      "„Überrasch mich“ startet jetzt auch dann Musik, wenn gerade nichts läuft."
     ],
     "files": {
       "android": {
-        "sha256": "69175f10ac67c03cfce9b29002ee44a8d3d3856058453d5aef7baf46adf57faf",
-        "bytes": 47785691
+        "sha256": "a0662305243ccbfe6179a6a5aae5c9d44b327447e58d2807f8f6156ef57df24e",
+        "bytes": 47800712
       }
     }
   },
-  "signature": "NgfZ8zGjlfh7T55AE2SUe43GO6tfXSSW/hM8tL80yX3ksGyt2l876EqBKsk+nuhzF+UgpjHjM4hVMV/BJr6FBA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":377,\"minimum\":0,\"notes\":[\"Hinweise und Fenster, die sich nach einer Auswahl schließen, blenden jetzt weich aus.\",\"Fehlermeldungen am PC sind verständlicher.\",\"Weniger Ballast beim Start und kürzere Pause beim Wischen.\"],\"files\":{\"android\":{\"sha256\":\"69175f10ac67c03cfce9b29002ee44a8d3d3856058453d5aef7baf46adf57faf\",\"bytes\":47785691}}}"
+  "signature": "cgwbcCTqDnhBZnQJgZ6YaOn6SF5xERrSEdOzeHNe1oDS5iAGUcUEpzm05Lx/vJpj8eI54ImS8D4Jlm7ccACNDw==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":380,\"minimum\":0,\"notes\":[\"Neu am PC: Statt der Musikblume kann eine Katze über deinen Bildschirm laufen und die Musik steuern. Du findest sie in den Einstellungen unter „Begleiter am PC“.\",\"Cortex ist das Gehirn der Katze: Sie sagt dir Termine, sucht Musik aus und antwortet als Sprechblase.\",\"„Überrasch mich“ startet jetzt auch dann Musik, wenn gerade nichts läuft.\"],\"files\":{\"android\":{\"sha256\":\"a0662305243ccbfe6179a6a5aae5c9d44b327447e58d2807f8f6156ef57df24e\",\"bytes\":47800712}}}"
 }
