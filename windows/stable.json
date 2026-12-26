@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 380,
+    "build": 384,
     "minimum": 0,
     "notes": [
-      "Neu am PC: Statt der Musikblume kann eine Katze über deinen Bildschirm laufen und die Musik steuern. Du findest sie in den Einstellungen unter „Begleiter am PC“.",
-      "Cortex ist das Gehirn der Katze: Sie sagt dir Termine, sucht Musik aus und antwortet als Sprechblase.",
-      "„Überrasch mich“ startet jetzt auch dann Musik, wenn gerade nichts läuft."
+      "Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.",
+      "Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.",
+      "Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück."
     ],
     "files": {
       "windows": {
-        "sha256": "c70742b02bf2584fa66cfdf270d16d5b807e3423e9ce85a60284027ca14b4982",
-        "bytes": 260418674,
+        "sha256": "236e9fb802e169897e68c8582280dad084aeb8491488e77505646e3f2c9db17c",
+        "bytes": 262834916,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 380,
-            "file": "Sonora-1.5.8-380-windows-x64.zip",
-            "bytes": 260418674,
-            "sha256": "c70742b02bf2584fa66cfdf270d16d5b807e3423e9ce85a60284027ca14b4982"
+            "build": 384,
+            "file": "Sonora-1.5.8-384-windows-x64.zip",
+            "bytes": 262834916,
+            "sha256": "236e9fb802e169897e68c8582280dad084aeb8491488e77505646e3f2c9db17c"
           },
-          "signature": "OsiR+I4xtx08oWqapG9IUMCB7VI2dzULEgr3CopVfQ6Uvabf6E80HrIBFJi2WeeEvaSs19RFLmO6J78M3FY4Dw=="
+          "signature": "0RSZ+KcZB+YkP6Xz/a/ebVRVm7TbK4LCjWM11bq4UQ7U+KGuEkj2/nRPrICM8aWBcTA/0Fs0HvbMBpMa8ppMDg=="
         }
       }
     }
   },
-  "signature": "ypOXX7xY1TRt3G3n54t2z+4wEGTDGKJRnLDHFNbOl1Yskucrq0STY93M2cquHmKLqQ1ZTdLO5XpsO/ICMYDkBA=="
+  "signature": "3XW8q1sCutoPPXhuP0Jz+RllgvtU+AvwlsdcRkmfvUM7cAUaAZF4wW5FQgdM5W1d9c8dwut3UbB8bTF/qZs4Bg=="
 }
