@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 384,
+    "build": 387,
     "minimum": 0,
     "notes": [
-      "Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.",
-      "Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.",
-      "Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück."
+      "Neues Menü für Katze und Musikblume am Handy: ein kleiner Player mit Cover, Zeitleiste und Schlaf-Timer in den Farben deines Designs, etwa halb so hoch wie vorher.",
+      "Katze im Spinnennetz: hochheben und eine Sekunde stillhalten, dann bleibt sie genau dort. Beim Ziehen gibt das Netz nach und federt zurück.",
+      "Katze und Musikblume folgen dem Finger beim Verschieben direkt, ohne nachzugleiten."
     ],
     "files": {
       "android": {
-        "sha256": "ad7e04f0c3f17945e92b37b3556c84fd93d54008e05bcbf0a72bace1b69b0135",
-        "bytes": 47870528
+        "sha256": "7c3dcad05d5a86d2c8ca64e2e253338a8abed1e3675c5fed12f1e7e4315e1b5e",
+        "bytes": 47883276
       }
     }
   },
-  "signature": "8dQ65AbV+kSI768xC6nfUaI7Dtc2bpw3i4gyOcLuorzlYTYgegCyIOMDWJrwB/m46ymGJuwqRb1RRNvjrdM7CQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":384,\"minimum\":0,\"notes\":[\"Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.\",\"Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.\",\"Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück.\"],\"files\":{\"android\":{\"sha256\":\"ad7e04f0c3f17945e92b37b3556c84fd93d54008e05bcbf0a72bace1b69b0135\",\"bytes\":47870528}}}"
+  "signature": "FdiQIbl+fXuWI0cgp3PL8kI0Bj9vIo+s2V8vn7kNqi+K2dpDn3tbA6SdAVYp6zOJ2mfQnpyMBDFpJTh5/H7NDg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":387,\"minimum\":0,\"notes\":[\"Neues Menü für Katze und Musikblume am Handy: ein kleiner Player mit Cover, Zeitleiste und Schlaf-Timer in den Farben deines Designs, etwa halb so hoch wie vorher.\",\"Katze im Spinnennetz: hochheben und eine Sekunde stillhalten, dann bleibt sie genau dort. Beim Ziehen gibt das Netz nach und federt zurück.\",\"Katze und Musikblume folgen dem Finger beim Verschieben direkt, ohne nachzugleiten.\"],\"files\":{\"android\":{\"sha256\":\"7c3dcad05d5a86d2c8ca64e2e253338a8abed1e3675c5fed12f1e7e4315e1b5e\",\"bytes\":47883276}}}"
 }
