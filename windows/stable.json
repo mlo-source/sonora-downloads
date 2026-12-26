@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 384,
+    "build": 387,
     "minimum": 0,
     "notes": [
-      "Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.",
-      "Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.",
-      "Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück."
+      "Neues Menü für Katze und Musikblume am Handy: ein kleiner Player mit Cover, Zeitleiste und Schlaf-Timer in den Farben deines Designs, etwa halb so hoch wie vorher.",
+      "Katze im Spinnennetz: hochheben und eine Sekunde stillhalten, dann bleibt sie genau dort. Beim Ziehen gibt das Netz nach und federt zurück.",
+      "Katze und Musikblume folgen dem Finger beim Verschieben direkt, ohne nachzugleiten."
     ],
     "files": {
       "windows": {
-        "sha256": "236e9fb802e169897e68c8582280dad084aeb8491488e77505646e3f2c9db17c",
-        "bytes": 262834916,
+        "sha256": "e49c2cb4ecde7b9eb6109130aedb32db89a589184301e0a9f223439d67dba955",
+        "bytes": 262837723,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 384,
-            "file": "Sonora-1.5.8-384-windows-x64.zip",
-            "bytes": 262834916,
-            "sha256": "236e9fb802e169897e68c8582280dad084aeb8491488e77505646e3f2c9db17c"
+            "build": 387,
+            "file": "Sonora-1.5.8-387-windows-x64.zip",
+            "bytes": 262837723,
+            "sha256": "e49c2cb4ecde7b9eb6109130aedb32db89a589184301e0a9f223439d67dba955"
           },
-          "signature": "0RSZ+KcZB+YkP6Xz/a/ebVRVm7TbK4LCjWM11bq4UQ7U+KGuEkj2/nRPrICM8aWBcTA/0Fs0HvbMBpMa8ppMDg=="
+          "signature": "AeRiXvc6hs32jmxYMWZd1++5a17yiJ0cIoC/k4Bq9le8r6D72RewiNJKBmzn7HePTO9C3bi53fDTsQEIHnXlDw=="
         }
       }
     }
   },
-  "signature": "3XW8q1sCutoPPXhuP0Jz+RllgvtU+AvwlsdcRkmfvUM7cAUaAZF4wW5FQgdM5W1d9c8dwut3UbB8bTF/qZs4Bg=="
+  "signature": "juEDTT7d2xf7jNZWDCcF/vMLhnQAds3RmAFXnaJ3QD+xFhQkfM397FmYg7rZz66XbbnbgV5XbuxGE/1yxTMhAw=="
 }
