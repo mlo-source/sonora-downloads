@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 387,
+    "build": 390,
     "minimum": 0,
     "notes": [
-      "Neues Menü für Katze und Musikblume am Handy: ein kleiner Player mit Cover, Zeitleiste und Schlaf-Timer in den Farben deines Designs, etwa halb so hoch wie vorher.",
-      "Katze im Spinnennetz: hochheben und eine Sekunde stillhalten, dann bleibt sie genau dort. Beim Ziehen gibt das Netz nach und federt zurück.",
-      "Katze und Musikblume folgen dem Finger beim Verschieben direkt, ohne nachzugleiten."
+      "Android: Gespeicherte Songs liegen jetzt in Sonora selbst. Löschst du die App, löscht Android die Songs mit.",
+      "Songs, die du schon gespeichert hast, ziehen nach dem Update im Hintergrund um. Playlists, Favoriten und Wecker bleiben gleich.",
+      "Andere Musik-Apps sehen Songs aus Sonora dadurch nicht mehr. Komplettsicherungen und Videos bleiben unter Downloads → Sonora."
     ],
     "files": {
       "windows": {
-        "sha256": "e49c2cb4ecde7b9eb6109130aedb32db89a589184301e0a9f223439d67dba955",
-        "bytes": 262837723,
+        "sha256": "6127b7bccf5e07fc48039e66558790c199da0e0d237e83e5110563cb82bd6407",
+        "bytes": 262859834,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 387,
-            "file": "Sonora-1.5.8-387-windows-x64.zip",
-            "bytes": 262837723,
-            "sha256": "e49c2cb4ecde7b9eb6109130aedb32db89a589184301e0a9f223439d67dba955"
+            "build": 390,
+            "file": "Sonora-1.5.8-390-windows-x64.zip",
+            "bytes": 262859834,
+            "sha256": "6127b7bccf5e07fc48039e66558790c199da0e0d237e83e5110563cb82bd6407"
           },
-          "signature": "AeRiXvc6hs32jmxYMWZd1++5a17yiJ0cIoC/k4Bq9le8r6D72RewiNJKBmzn7HePTO9C3bi53fDTsQEIHnXlDw=="
+          "signature": "tGVNRzSCdKa0ltzr2Rnvl6IfekTMV8DwsxIK/XZOPGWb+zh91wc1OC1Km3SZ6vRHe99lOhlg7pSA1yUVM5CzCQ=="
         }
       }
     }
   },
-  "signature": "juEDTT7d2xf7jNZWDCcF/vMLhnQAds3RmAFXnaJ3QD+xFhQkfM397FmYg7rZz66XbbnbgV5XbuxGE/1yxTMhAw=="
+  "signature": "kiKfcg2JbQFFbGfLGJWaz6Ub2nz3hpwCqnSZGOo2n+YHGjEix0V/K3EA3CSqC/zjD2ApDhbvLzt8KvoYqkAQDQ=="
 }
