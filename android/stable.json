@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 380,
+    "build": 384,
     "minimum": 0,
     "notes": [
-      "Neu am PC: Statt der Musikblume kann eine Katze über deinen Bildschirm laufen und die Musik steuern. Du findest sie in den Einstellungen unter „Begleiter am PC“.",
-      "Cortex ist das Gehirn der Katze: Sie sagt dir Termine, sucht Musik aus und antwortet als Sprechblase.",
-      "„Überrasch mich“ startet jetzt auch dann Musik, wenn gerade nichts läuft."
+      "Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.",
+      "Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.",
+      "Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück."
     ],
     "files": {
       "android": {
-        "sha256": "a0662305243ccbfe6179a6a5aae5c9d44b327447e58d2807f8f6156ef57df24e",
-        "bytes": 47800712
+        "sha256": "ad7e04f0c3f17945e92b37b3556c84fd93d54008e05bcbf0a72bace1b69b0135",
+        "bytes": 47870528
       }
     }
   },
-  "signature": "cgwbcCTqDnhBZnQJgZ6YaOn6SF5xERrSEdOzeHNe1oDS5iAGUcUEpzm05Lx/vJpj8eI54ImS8D4Jlm7ccACNDw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":380,\"minimum\":0,\"notes\":[\"Neu am PC: Statt der Musikblume kann eine Katze über deinen Bildschirm laufen und die Musik steuern. Du findest sie in den Einstellungen unter „Begleiter am PC“.\",\"Cortex ist das Gehirn der Katze: Sie sagt dir Termine, sucht Musik aus und antwortet als Sprechblase.\",\"„Überrasch mich“ startet jetzt auch dann Musik, wenn gerade nichts läuft.\"],\"files\":{\"android\":{\"sha256\":\"a0662305243ccbfe6179a6a5aae5c9d44b327447e58d2807f8f6156ef57df24e\",\"bytes\":47800712}}}"
+  "signature": "8dQ65AbV+kSI768xC6nfUaI7Dtc2bpw3i4gyOcLuorzlYTYgegCyIOMDWJrwB/m46ymGJuwqRb1RRNvjrdM7CQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":384,\"minimum\":0,\"notes\":[\"Die Katze gibt es jetzt auch auf Android: klein, über anderen Apps, mit denselben Bewegungen. Auswählen kannst du sie bei der schwebenden Musikblume.\",\"Am Handy: tippen für Pause, doppelt tippen für das Herz, wischen für den nächsten Titel, streicheln, hochheben und lange drücken für das Menü.\",\"Geräte verbinden bleibt mit VPN nicht mehr hängen. Eine ausgeblendete Katze oder Blüte holst du am PC in den Einstellungen sofort zurück.\"],\"files\":{\"android\":{\"sha256\":\"ad7e04f0c3f17945e92b37b3556c84fd93d54008e05bcbf0a72bace1b69b0135\",\"bytes\":47870528}}}"
 }
