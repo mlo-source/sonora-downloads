@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 390,
+    "build": 398,
     "minimum": 0,
     "notes": [
-      "Android: Gespeicherte Songs liegen jetzt in Sonora selbst. Löschst du die App, löscht Android die Songs mit.",
-      "Songs, die du schon gespeichert hast, ziehen nach dem Update im Hintergrund um. Playlists, Favoriten und Wecker bleiben gleich.",
-      "Andere Musik-Apps sehen Songs aus Sonora dadurch nicht mehr. Komplettsicherungen und Videos bleiben unter Downloads → Sonora."
+      "Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.",
+      "Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.",
+      "Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop."
     ],
     "files": {
       "windows": {
-        "sha256": "6127b7bccf5e07fc48039e66558790c199da0e0d237e83e5110563cb82bd6407",
-        "bytes": 262859834,
+        "sha256": "13e7d5d279629dec0f1abe627ae951f1c451b0ef90a4315ab62db446739e3e2b",
+        "bytes": 262949181,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 390,
-            "file": "Sonora-1.5.8-390-windows-x64.zip",
-            "bytes": 262859834,
-            "sha256": "6127b7bccf5e07fc48039e66558790c199da0e0d237e83e5110563cb82bd6407"
+            "build": 398,
+            "file": "Sonora-1.5.8-398-windows-x64.zip",
+            "bytes": 262949181,
+            "sha256": "13e7d5d279629dec0f1abe627ae951f1c451b0ef90a4315ab62db446739e3e2b"
           },
-          "signature": "tGVNRzSCdKa0ltzr2Rnvl6IfekTMV8DwsxIK/XZOPGWb+zh91wc1OC1Km3SZ6vRHe99lOhlg7pSA1yUVM5CzCQ=="
+          "signature": "RYWXMh6Z+Zp9vWRvS/MjQe5XNHePw6NduHbzW0LsOiLn3r6eZPkL5bafYC8l7UXWy/YK3dEbT+8kwzecMsmFCQ=="
         }
       }
     }
   },
-  "signature": "kiKfcg2JbQFFbGfLGJWaz6Ub2nz3hpwCqnSZGOo2n+YHGjEix0V/K3EA3CSqC/zjD2ApDhbvLzt8KvoYqkAQDQ=="
+  "signature": "ep86RcRYMNa5LKwJwCwFKBdO498xMFXkFmBT/khrOczElFXJlBooKiSKSriZSVtky1fZ5RMm/is9ykQz4SiqCQ=="
 }
