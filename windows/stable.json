@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 398,
+    "build": 399,
     "minimum": 0,
     "notes": [
-      "Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.",
-      "Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.",
-      "Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop."
+      "Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.",
+      "Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.",
+      "Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst."
     ],
     "files": {
       "windows": {
-        "sha256": "13e7d5d279629dec0f1abe627ae951f1c451b0ef90a4315ab62db446739e3e2b",
-        "bytes": 262949181,
+        "sha256": "b3cc23937db827edc0f0b15bb10cc8c5ea4d0af650d45d59cd5f09a87037cac6",
+        "bytes": 262965128,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 398,
-            "file": "Sonora-1.5.8-398-windows-x64.zip",
-            "bytes": 262949181,
-            "sha256": "13e7d5d279629dec0f1abe627ae951f1c451b0ef90a4315ab62db446739e3e2b"
+            "build": 399,
+            "file": "Sonora-1.5.8-399-windows-x64.zip",
+            "bytes": 262965128,
+            "sha256": "b3cc23937db827edc0f0b15bb10cc8c5ea4d0af650d45d59cd5f09a87037cac6"
           },
-          "signature": "RYWXMh6Z+Zp9vWRvS/MjQe5XNHePw6NduHbzW0LsOiLn3r6eZPkL5bafYC8l7UXWy/YK3dEbT+8kwzecMsmFCQ=="
+          "signature": "lDPYdPYCcJPs/PXv5O+T5GZ9DLEbegJvUsSos711DoFDDYJc8qCyEDpPXG25hBTnkJyKbveJM1WtQWIstJaFAg=="
         }
       }
     }
   },
-  "signature": "ep86RcRYMNa5LKwJwCwFKBdO498xMFXkFmBT/khrOczElFXJlBooKiSKSriZSVtky1fZ5RMm/is9ykQz4SiqCQ=="
+  "signature": "Zque/H+inRFxvnJwvyBaDFCoQOOAoL+6pAaLY5MrwFaE6Q0UPawOcsPn5uaA+VcEEsG+94H8NdCrXHsFbBVeAA=="
 }
