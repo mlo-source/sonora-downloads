@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 399,
+    "build": 401,
     "minimum": 0,
     "notes": [
-      "Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.",
-      "Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.",
-      "Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst."
+      "Cortex beantwortet jetzt allgemeine Fragen: Länder, Tiere, Technik, Menschen, Spiele, Übersetzungen. Über 5.500 Angaben kennt er ohne Internet, auf Deutsch, Englisch und Türkisch.",
+      "Er vergleicht und denkt mit: „Was ist größer, Russland oder Kanada?“, danach einfach „Und Spanien?“ oder „Erzähl mehr“.",
+      "Weiß er etwas nicht, schlägt er mit deiner Erlaubnis in mehreren freien Quellen nach, nennt sie und merkt sich die Antwort."
     ],
     "files": {
       "windows": {
-        "sha256": "b3cc23937db827edc0f0b15bb10cc8c5ea4d0af650d45d59cd5f09a87037cac6",
-        "bytes": 262965128,
+        "sha256": "0e08b862443f48fa25e98b5da2553b2896899bc50db73de179403385ea05d606",
+        "bytes": 263117196,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 399,
-            "file": "Sonora-1.5.8-399-windows-x64.zip",
-            "bytes": 262965128,
-            "sha256": "b3cc23937db827edc0f0b15bb10cc8c5ea4d0af650d45d59cd5f09a87037cac6"
+            "build": 401,
+            "file": "Sonora-1.5.8-401-windows-x64.zip",
+            "bytes": 263117196,
+            "sha256": "0e08b862443f48fa25e98b5da2553b2896899bc50db73de179403385ea05d606"
           },
-          "signature": "lDPYdPYCcJPs/PXv5O+T5GZ9DLEbegJvUsSos711DoFDDYJc8qCyEDpPXG25hBTnkJyKbveJM1WtQWIstJaFAg=="
+          "signature": "lzSVckLCKLTXgEwGGUFIE0oGIgsyEOFdp5zZWUOVO6OV2A7PJr+3/flQVDeCbsMKlHzZEFCSJhEzhWyGPEF8DA=="
         }
       }
     }
   },
-  "signature": "Zque/H+inRFxvnJwvyBaDFCoQOOAoL+6pAaLY5MrwFaE6Q0UPawOcsPn5uaA+VcEEsG+94H8NdCrXHsFbBVeAA=="
+  "signature": "PtGPDrJChxy/Kr7V3se49TR2s1QOwapS/b3V8nxwIQO4kJWabFVGI/pxvLVc++z8nQJOKZszAHiGonSMZSOMBQ=="
 }
