@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 405,
+    "build": 409,
     "minimum": 0,
     "notes": [
-      "Cortex weiß jetzt, welche Seite offen ist: „Benenne diese Playlist um“, „Spiel das dritte Lied“ oder „Lade das hier runter“ klappen direkt.",
-      "„Mach das rückgängig“ nimmt auch zurück, was du selbst angeklickt hast, zum Beispiel eine gelöschte Playlist oder ein entferntes Herz.",
-      "„Was habe ich gerade gemacht?“ zeigt deine letzten Änderungen. Das bleibt nur 15 Minuten im Arbeitsspeicher und lässt sich in der Cortex-Zentrale unter „Quellen“ ausschalten."
+      "Neue Startanimation in 3D: Die Blüte öffnet sich, während Sonora lädt, und hält den Start nicht auf.",
+      "App-Symbol wählbar: Original, Matt, Glas, Gold oder Nachtblüte. Zu finden unter Einstellungen, Bedienung & Hilfe.",
+      "Cortex antwortet schneller: Die eingebaute Denkpause vor jedem Befehl ist weg."
     ],
     "files": {
       "windows": {
-        "sha256": "b04ff9b19c08b8f51ff32a0e12d9d527998d4c79e044ab292d265d782cdae0bb",
-        "bytes": 263289278,
+        "sha256": "906b73a948911647dabe86248f67e6fbf56b7a823dc539612628e3c0a4d28382",
+        "bytes": 263842401,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 405,
-            "file": "Sonora-1.5.8-405-windows-x64.zip",
-            "bytes": 263289278,
-            "sha256": "b04ff9b19c08b8f51ff32a0e12d9d527998d4c79e044ab292d265d782cdae0bb"
+            "build": 409,
+            "file": "Sonora-1.5.8-409-windows-x64.zip",
+            "bytes": 263842401,
+            "sha256": "906b73a948911647dabe86248f67e6fbf56b7a823dc539612628e3c0a4d28382"
           },
-          "signature": "zJLil8TTU1YDlngGA82A/LCM5Ifau+Oca4LhxZkaN415J6qtVQFDIziSSfAUb5Xhts7HIsqhgG8YbpaduYd8DQ=="
+          "signature": "SO4gOHJBqga2BMu+0VgnhuwrJYQEISmPZ7LSXOt69Ynk55IkJhmt3b5S4plyWhChesvli2JalRC/BEdMUU/qCA=="
         }
       }
     }
   },
-  "signature": "ClEFieiHC0uQZYx9Tq62LKdSX0JQvYFdccY9k0fFgSBrjrud2L0uaiHCO731fbo+Cy/wZat8ewbfbYRjuDf2DA=="
+  "signature": "zUanH/tWa9D67HfpZNMKs32GCCKDSIKZyy48fCoGVA5BVwWYKmKqRfQ4b5ZbN+WmkSqgDUK/auAxC39VLwxaBw=="
 }
