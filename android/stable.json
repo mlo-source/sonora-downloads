@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 399,
+    "build": 401,
     "minimum": 0,
     "notes": [
-      "Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.",
-      "Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.",
-      "Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst."
+      "Cortex beantwortet jetzt allgemeine Fragen: Länder, Tiere, Technik, Menschen, Spiele, Übersetzungen. Über 5.500 Angaben kennt er ohne Internet, auf Deutsch, Englisch und Türkisch.",
+      "Er vergleicht und denkt mit: „Was ist größer, Russland oder Kanada?“, danach einfach „Und Spanien?“ oder „Erzähl mehr“.",
+      "Weiß er etwas nicht, schlägt er mit deiner Erlaubnis in mehreren freien Quellen nach, nennt sie und merkt sich die Antwort."
     ],
     "files": {
       "android": {
-        "sha256": "9f980e384f5b4b9d1f8f0f361686d48cdd42b09b5f9e4900dab03f55b0ba1905",
-        "bytes": 47973465
+        "sha256": "794e22fa32573698ad6e0bf1611487661e13b5549448709b878a798e756fe4da",
+        "bytes": 48122359
       }
     }
   },
-  "signature": "1yJJwOajiOAKsqnU7H3+ZN5yuqYsyAqVD6HwsD9HnOOaB0vFwovy9LQYetsAvI5L6aJorDCMG63OS0MYMhfVCA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":399,\"minimum\":0,\"notes\":[\"Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.\",\"Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.\",\"Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst.\"],\"files\":{\"android\":{\"sha256\":\"9f980e384f5b4b9d1f8f0f361686d48cdd42b09b5f9e4900dab03f55b0ba1905\",\"bytes\":47973465}}}"
+  "signature": "2SpbTfdyQXR0eWzcWAzLzTCHrGJXoETthIMZZfApmFN1TLKdjvd2k7yv162sK2ElyVcjmR9s5sTkAXYmBzYXCA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":401,\"minimum\":0,\"notes\":[\"Cortex beantwortet jetzt allgemeine Fragen: Länder, Tiere, Technik, Menschen, Spiele, Übersetzungen. Über 5.500 Angaben kennt er ohne Internet, auf Deutsch, Englisch und Türkisch.\",\"Er vergleicht und denkt mit: „Was ist größer, Russland oder Kanada?“, danach einfach „Und Spanien?“ oder „Erzähl mehr“.\",\"Weiß er etwas nicht, schlägt er mit deiner Erlaubnis in mehreren freien Quellen nach, nennt sie und merkt sich die Antwort.\"],\"files\":{\"android\":{\"sha256\":\"794e22fa32573698ad6e0bf1611487661e13b5549448709b878a798e756fe4da\",\"bytes\":48122359}}}"
 }
