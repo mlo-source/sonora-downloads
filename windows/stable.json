@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 401,
+    "build": 405,
     "minimum": 0,
     "notes": [
-      "Cortex beantwortet jetzt allgemeine Fragen: Länder, Tiere, Technik, Menschen, Spiele, Übersetzungen. Über 5.500 Angaben kennt er ohne Internet, auf Deutsch, Englisch und Türkisch.",
-      "Er vergleicht und denkt mit: „Was ist größer, Russland oder Kanada?“, danach einfach „Und Spanien?“ oder „Erzähl mehr“.",
-      "Weiß er etwas nicht, schlägt er mit deiner Erlaubnis in mehreren freien Quellen nach, nennt sie und merkt sich die Antwort."
+      "Cortex weiß jetzt, welche Seite offen ist: „Benenne diese Playlist um“, „Spiel das dritte Lied“ oder „Lade das hier runter“ klappen direkt.",
+      "„Mach das rückgängig“ nimmt auch zurück, was du selbst angeklickt hast, zum Beispiel eine gelöschte Playlist oder ein entferntes Herz.",
+      "„Was habe ich gerade gemacht?“ zeigt deine letzten Änderungen. Das bleibt nur 15 Minuten im Arbeitsspeicher und lässt sich in der Cortex-Zentrale unter „Quellen“ ausschalten."
     ],
     "files": {
       "windows": {
-        "sha256": "0e08b862443f48fa25e98b5da2553b2896899bc50db73de179403385ea05d606",
-        "bytes": 263117196,
+        "sha256": "b04ff9b19c08b8f51ff32a0e12d9d527998d4c79e044ab292d265d782cdae0bb",
+        "bytes": 263289278,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 401,
-            "file": "Sonora-1.5.8-401-windows-x64.zip",
-            "bytes": 263117196,
-            "sha256": "0e08b862443f48fa25e98b5da2553b2896899bc50db73de179403385ea05d606"
+            "build": 405,
+            "file": "Sonora-1.5.8-405-windows-x64.zip",
+            "bytes": 263289278,
+            "sha256": "b04ff9b19c08b8f51ff32a0e12d9d527998d4c79e044ab292d265d782cdae0bb"
           },
-          "signature": "lzSVckLCKLTXgEwGGUFIE0oGIgsyEOFdp5zZWUOVO6OV2A7PJr+3/flQVDeCbsMKlHzZEFCSJhEzhWyGPEF8DA=="
+          "signature": "zJLil8TTU1YDlngGA82A/LCM5Ifau+Oca4LhxZkaN415J6qtVQFDIziSSfAUb5Xhts7HIsqhgG8YbpaduYd8DQ=="
         }
       }
     }
   },
-  "signature": "PtGPDrJChxy/Kr7V3se49TR2s1QOwapS/b3V8nxwIQO4kJWabFVGI/pxvLVc++z8nQJOKZszAHiGonSMZSOMBQ=="
+  "signature": "ClEFieiHC0uQZYx9Tq62LKdSX0JQvYFdccY9k0fFgSBrjrud2L0uaiHCO731fbo+Cy/wZat8ewbfbYRjuDf2DA=="
 }
