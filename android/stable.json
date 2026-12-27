@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 390,
+    "build": 398,
     "minimum": 0,
     "notes": [
-      "Android: Gespeicherte Songs liegen jetzt in Sonora selbst. Löschst du die App, löscht Android die Songs mit.",
-      "Songs, die du schon gespeichert hast, ziehen nach dem Update im Hintergrund um. Playlists, Favoriten und Wecker bleiben gleich.",
-      "Andere Musik-Apps sehen Songs aus Sonora dadurch nicht mehr. Komplettsicherungen und Videos bleiben unter Downloads → Sonora."
+      "Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.",
+      "Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.",
+      "Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop."
     ],
     "files": {
       "android": {
-        "sha256": "1c47b2ad973722e5e734495206797017f7ca7f80b6ce11b83b3a3bfda9aee21c",
-        "bytes": 47908684
+        "sha256": "f0c045e74b8fc5f2c852d4bcd8d2fc054c0443c53b941d1220f88e1d5f5a8427",
+        "bytes": 47961414
       }
     }
   },
-  "signature": "F0m6/HLwJmWrtn9pLDcFdCBrIZR7JmpRXe9SjhOZHwEQY6ASpCROK7EvZR63NVNDFLi12n50RHyJDiUAFK6MBg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":390,\"minimum\":0,\"notes\":[\"Android: Gespeicherte Songs liegen jetzt in Sonora selbst. Löschst du die App, löscht Android die Songs mit.\",\"Songs, die du schon gespeichert hast, ziehen nach dem Update im Hintergrund um. Playlists, Favoriten und Wecker bleiben gleich.\",\"Andere Musik-Apps sehen Songs aus Sonora dadurch nicht mehr. Komplettsicherungen und Videos bleiben unter Downloads → Sonora.\"],\"files\":{\"android\":{\"sha256\":\"1c47b2ad973722e5e734495206797017f7ca7f80b6ce11b83b3a3bfda9aee21c\",\"bytes\":47908684}}}"
+  "signature": "EE+RCbtC/MvHFswlfL8DdzEdr0CBnaetUjeMFXuo0EPc1H4UF1tsSv81ccviML1njjOVBcCMb/29sEgLKv+GCg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":398,\"minimum\":0,\"notes\":[\"Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.\",\"Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.\",\"Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop.\"],\"files\":{\"android\":{\"sha256\":\"f0c045e74b8fc5f2c852d4bcd8d2fc054c0443c53b941d1220f88e1d5f5a8427\",\"bytes\":47961414}}}"
 }
