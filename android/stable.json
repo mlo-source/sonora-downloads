@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 405,
+    "build": 409,
     "minimum": 0,
     "notes": [
-      "Cortex weiß jetzt, welche Seite offen ist: „Benenne diese Playlist um“, „Spiel das dritte Lied“ oder „Lade das hier runter“ klappen direkt.",
-      "„Mach das rückgängig“ nimmt auch zurück, was du selbst angeklickt hast, zum Beispiel eine gelöschte Playlist oder ein entferntes Herz.",
-      "„Was habe ich gerade gemacht?“ zeigt deine letzten Änderungen. Das bleibt nur 15 Minuten im Arbeitsspeicher und lässt sich in der Cortex-Zentrale unter „Quellen“ ausschalten."
+      "Neue Startanimation in 3D: Die Blüte öffnet sich, während Sonora lädt, und hält den Start nicht auf.",
+      "App-Symbol wählbar: Original, Matt, Glas, Gold oder Nachtblüte. Zu finden unter Einstellungen, Bedienung & Hilfe.",
+      "Cortex antwortet schneller: Die eingebaute Denkpause vor jedem Befehl ist weg."
     ],
     "files": {
       "android": {
-        "sha256": "9efa35aaf16bfecc38c379c2f9752c4e1b0ee720529cc8903291d8156a21db5e",
-        "bytes": 48285494
+        "sha256": "ab073037666e2ca18bde9b3eb4ab750c0907ac35e44654793aab9806f48b793b",
+        "bytes": 49036739
       }
     }
   },
-  "signature": "+fDMYOg9IfNBcB3gV3WviWwChy6XeR6X8oqeAJOR+8a8gHVgWcc6vhpJPXfKjme2wlaLy7CVhdAMLCKHLiUGDQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":405,\"minimum\":0,\"notes\":[\"Cortex weiß jetzt, welche Seite offen ist: „Benenne diese Playlist um“, „Spiel das dritte Lied“ oder „Lade das hier runter“ klappen direkt.\",\"„Mach das rückgängig“ nimmt auch zurück, was du selbst angeklickt hast, zum Beispiel eine gelöschte Playlist oder ein entferntes Herz.\",\"„Was habe ich gerade gemacht?“ zeigt deine letzten Änderungen. Das bleibt nur 15 Minuten im Arbeitsspeicher und lässt sich in der Cortex-Zentrale unter „Quellen“ ausschalten.\"],\"files\":{\"android\":{\"sha256\":\"9efa35aaf16bfecc38c379c2f9752c4e1b0ee720529cc8903291d8156a21db5e\",\"bytes\":48285494}}}"
+  "signature": "mx/4B4czgaGQjybOuaK8jz7x3FlwlgdTibOx7VahSi8MnRWqrbaMHTo1wqfPwzuHym0wGCx9lMepsjRnTBKICA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":409,\"minimum\":0,\"notes\":[\"Neue Startanimation in 3D: Die Blüte öffnet sich, während Sonora lädt, und hält den Start nicht auf.\",\"App-Symbol wählbar: Original, Matt, Glas, Gold oder Nachtblüte. Zu finden unter Einstellungen, Bedienung & Hilfe.\",\"Cortex antwortet schneller: Die eingebaute Denkpause vor jedem Befehl ist weg.\"],\"files\":{\"android\":{\"sha256\":\"ab073037666e2ca18bde9b3eb4ab750c0907ac35e44654793aab9806f48b793b\",\"bytes\":49036739}}}"
 }
