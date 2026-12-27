@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 398,
+    "build": 399,
     "minimum": 0,
     "notes": [
-      "Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.",
-      "Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.",
-      "Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop."
+      "Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.",
+      "Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.",
+      "Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst."
     ],
     "files": {
       "android": {
-        "sha256": "f0c045e74b8fc5f2c852d4bcd8d2fc054c0443c53b941d1220f88e1d5f5a8427",
-        "bytes": 47961414
+        "sha256": "9f980e384f5b4b9d1f8f0f361686d48cdd42b09b5f9e4900dab03f55b0ba1905",
+        "bytes": 47973465
       }
     }
   },
-  "signature": "EE+RCbtC/MvHFswlfL8DdzEdr0CBnaetUjeMFXuo0EPc1H4UF1tsSv81ccviML1njjOVBcCMb/29sEgLKv+GCg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":398,\"minimum\":0,\"notes\":[\"Diktieren am Handy: Ist dein Handy im WLAN mit deinem PC gekoppelt und dort Whisper eingeschaltet, erscheint an Textfeldern ein Mikrofon. Dein PC schreibt mit.\",\"Windows: Die Spiel-Erkennung braucht deutlich weniger Arbeitsspeicher.\",\"Nach dem Abmelden verschwinden Termine und Aufgaben sofort vom Desktop.\"],\"files\":{\"android\":{\"sha256\":\"f0c045e74b8fc5f2c852d4bcd8d2fc054c0443c53b941d1220f88e1d5f5a8427\",\"bytes\":47961414}}}"
+  "signature": "1yJJwOajiOAKsqnU7H3+ZN5yuqYsyAqVD6HwsD9HnOOaB0vFwovy9LQYetsAvI5L6aJorDCMG63OS0MYMhfVCA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":399,\"minimum\":0,\"notes\":[\"Neu: das Schnellmenü. Der Knopf mit den neun Punkten oben bringt dich mit zwei Tipps überall hin. Was drin ist, bestimmst du.\",\"Sonora Lab ist aufgeräumt: Kacheln statt langer Listen, mit Suche.\",\"Windows: Widgets sitzen klein am Bildschirmrand und klappen auf, wenn du mit der Maus darauf gehst.\"],\"files\":{\"android\":{\"sha256\":\"9f980e384f5b4b9d1f8f0f361686d48cdd42b09b5f9e4900dab03f55b0ba1905\",\"bytes\":47973465}}}"
 }
