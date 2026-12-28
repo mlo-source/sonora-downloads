@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 418,
+    "build": 420,
     "minimum": 0,
     "notes": [
-      "Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.",
-      "Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.",
-      "Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern."
+      "Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.",
+      "Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.",
+      "Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht."
     ],
     "files": {
       "android": {
-        "sha256": "99e62a64eb84de097313a9efcb1ec9135ef5e8ea3c8990c1fcd0d33b604d57ef",
-        "bytes": 49074240
+        "sha256": "8168af50ebd36732a46c4dd017b6784fc14d90cdc385c3ab4497811898b3cb10",
+        "bytes": 49083365
       }
     }
   },
-  "signature": "YrPFZpdLsA3qIxv4Hf3XRWpss0HHi9IRrystK7dgxxTiM/ZBqzSeShQanMT2cDwL0XvsmncnHb6QcZ9Ns2ycBQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":418,\"minimum\":0,\"notes\":[\"Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.\",\"Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.\",\"Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern.\"],\"files\":{\"android\":{\"sha256\":\"99e62a64eb84de097313a9efcb1ec9135ef5e8ea3c8990c1fcd0d33b604d57ef\",\"bytes\":49074240}}}"
+  "signature": "9/bwv0Xi210zok2+PurNZIrcaWnmMf3zZNqSqxEKxjlp5MnoOzk1hmHUFXPR5BOMUVqOsc/6ldxHl83XCrz9DQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":420,\"minimum\":0,\"notes\":[\"Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.\",\"Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.\",\"Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht.\"],\"files\":{\"android\":{\"sha256\":\"8168af50ebd36732a46c4dd017b6784fc14d90cdc385c3ab4497811898b3cb10\",\"bytes\":49083365}}}"
 }
