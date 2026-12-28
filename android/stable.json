@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 409,
+    "build": 418,
     "minimum": 0,
     "notes": [
-      "Neue Startanimation in 3D: Die Blüte öffnet sich, während Sonora lädt, und hält den Start nicht auf.",
-      "App-Symbol wählbar: Original, Matt, Glas, Gold oder Nachtblüte. Zu finden unter Einstellungen, Bedienung & Hilfe.",
-      "Cortex antwortet schneller: Die eingebaute Denkpause vor jedem Befehl ist weg."
+      "Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.",
+      "Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.",
+      "Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern."
     ],
     "files": {
       "android": {
-        "sha256": "ab073037666e2ca18bde9b3eb4ab750c0907ac35e44654793aab9806f48b793b",
-        "bytes": 49036739
+        "sha256": "99e62a64eb84de097313a9efcb1ec9135ef5e8ea3c8990c1fcd0d33b604d57ef",
+        "bytes": 49074240
       }
     }
   },
-  "signature": "mx/4B4czgaGQjybOuaK8jz7x3FlwlgdTibOx7VahSi8MnRWqrbaMHTo1wqfPwzuHym0wGCx9lMepsjRnTBKICA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":409,\"minimum\":0,\"notes\":[\"Neue Startanimation in 3D: Die Blüte öffnet sich, während Sonora lädt, und hält den Start nicht auf.\",\"App-Symbol wählbar: Original, Matt, Glas, Gold oder Nachtblüte. Zu finden unter Einstellungen, Bedienung & Hilfe.\",\"Cortex antwortet schneller: Die eingebaute Denkpause vor jedem Befehl ist weg.\"],\"files\":{\"android\":{\"sha256\":\"ab073037666e2ca18bde9b3eb4ab750c0907ac35e44654793aab9806f48b793b\",\"bytes\":49036739}}}"
+  "signature": "YrPFZpdLsA3qIxv4Hf3XRWpss0HHi9IRrystK7dgxxTiM/ZBqzSeShQanMT2cDwL0XvsmncnHb6QcZ9Ns2ycBQ==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":418,\"minimum\":0,\"notes\":[\"Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.\",\"Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.\",\"Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern.\"],\"files\":{\"android\":{\"sha256\":\"99e62a64eb84de097313a9efcb1ec9135ef5e8ea3c8990c1fcd0d33b604d57ef\",\"bytes\":49074240}}}"
 }
