@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 418,
+    "build": 420,
     "minimum": 0,
     "notes": [
-      "Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.",
-      "Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.",
-      "Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern."
+      "Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.",
+      "Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.",
+      "Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht."
     ],
     "files": {
       "windows": {
-        "sha256": "584c78de97b0b8538db2f49dcaa13dbcb10750ad4ab80b992af7818147158ecb",
-        "bytes": 264347008,
+        "sha256": "2912b157dd326e7df7d2978eaf2fa1c099065e07fcead425860c4e82509e2286",
+        "bytes": 264352020,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 418,
-            "file": "Sonora-1.5.8-418-windows-x64.zip",
-            "bytes": 264347008,
-            "sha256": "584c78de97b0b8538db2f49dcaa13dbcb10750ad4ab80b992af7818147158ecb"
+            "build": 420,
+            "file": "Sonora-1.5.8-420-windows-x64.zip",
+            "bytes": 264352020,
+            "sha256": "2912b157dd326e7df7d2978eaf2fa1c099065e07fcead425860c4e82509e2286"
           },
-          "signature": "Ng8sgdtxQ2vY0FTlKUKnUppRFmek1+vDoOcPKmhWHXy724tPMcKGe9eR+Ov0Pb6aCAI8uGE2l8nGL2Hlx+EWAg=="
+          "signature": "VKXMYE98Gbg/0k9H6lx85f2qyy/ZSlLQVanEJPdyOeQazQW8GrKl3wwnb25vCZ+Y4Csqi9PM4v0rn11qAlavDg=="
         }
       }
     }
   },
-  "signature": "YX3OshW63d6iBqWKeOvyq8nPZyw4VJlBOmZtW17DSk8NZrBUSzzKgvNV5qHnicBjTQ2DGF7AzrlXmNeWarKTCQ=="
+  "signature": "nvh9oUc27/UJMJt2AlqiRPUJOQidz+DIYvv4vglrNH7KpjBDO5do45QSH2euD/FmIayZmkAo+qp8tCOu5+xUCQ=="
 }
