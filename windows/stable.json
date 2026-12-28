@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 413,
+    "build": 415,
     "minimum": 0,
     "notes": [
-      "Cortex bedient jetzt die App: „Mach die Widgets an“, „Musikleiste aus“, „Crossfade auf 5 Sekunden“, „App-Symbol auf Gold“ und vieles mehr. „Mach das rückgängig“ holt es zurück.",
-      "„Mach ein Backup“, „Such nach Updates“ und „Importiere eine Playlist“ gehen per Satz oder Stimme.",
-      "Playlists und gespeicherte Dateien löscht Cortex auf Wunsch, aber erst nach deiner Bestätigung."
+      "Große Kontrolle: Jede Seite geöffnet, tausende Knöpfe automatisch gedrückt, gefundene Fehler behoben.",
+      "Tempotrainer: Mit 90 %, 110 % oder ±5 % wird deine Bibliothek wieder gespeichert.",
+      "Geht eine Seite einmal kaputt, läuft der Rest von Sonora mit deiner Musik weiter."
     ],
     "files": {
       "windows": {
-        "sha256": "90fd75bb45dc0874a6c0a9ceae1f21e1de94e4cf95b80e2a78a1ece512890796",
-        "bytes": 264372380,
+        "sha256": "f6e787c2b98f21ca64efe232c948d4e50e688dafd9f9a2e45b9945502fdfe284",
+        "bytes": 264332080,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 413,
-            "file": "Sonora-1.5.8-413-windows-x64.zip",
-            "bytes": 264372380,
-            "sha256": "90fd75bb45dc0874a6c0a9ceae1f21e1de94e4cf95b80e2a78a1ece512890796"
+            "build": 415,
+            "file": "Sonora-1.5.8-415-windows-x64.zip",
+            "bytes": 264332080,
+            "sha256": "f6e787c2b98f21ca64efe232c948d4e50e688dafd9f9a2e45b9945502fdfe284"
           },
-          "signature": "3AV2fiW5DiyhFUuxyEYmWrQbmhVMv0opLoUu/qiSMi33fGXFnIMY1+lJhMAYiGoD+JLKA/r43x5B6zIDNzEkCA=="
+          "signature": "aymod7+0tyE5sg+/tKVkC1yuQRsFfZGB+vJ6TlU+DMUgFzGtQFzOhcnFpMozryJMBHZhPUhr01/svzsdOEwrAQ=="
         }
       }
     }
   },
-  "signature": "MwSECBTfA0dRkITv2Qek3EegOb6N9SMWoAM5blay3SQXy101o6lQiFS2l+QdbaGYdUUlY6XuO5QQn7KyPFQDBQ=="
+  "signature": "BAOZ/jpD3hURKGBDPcEEdZ8hUqYtR9OGLdg1mq6koMwZhucmQ/xRVl4RBgSWfb0pLV/Uk9v8wcP0Untc/RoEAw=="
 }
