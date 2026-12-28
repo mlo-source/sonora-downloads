@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 415,
+    "build": 418,
     "minimum": 0,
     "notes": [
-      "Große Kontrolle: Jede Seite geöffnet, tausende Knöpfe automatisch gedrückt, gefundene Fehler behoben.",
-      "Tempotrainer: Mit 90 %, 110 % oder ±5 % wird deine Bibliothek wieder gespeichert.",
-      "Geht eine Seite einmal kaputt, läuft der Rest von Sonora mit deiner Musik weiter."
+      "Handy: In der Seitenleiste mit Cortex sprechen. Termine, Notizen, Aufgaben und Musik, ohne Sonora zu öffnen.",
+      "Handy: Seitenleiste zum Reinziehen mit Uhr, Musik, Kalender, Aufgaben und Notizen, auch über anderen Apps. Einschalten unter Einstellungen, Widgets und Begleiter.",
+      "Handy: Große Termin-Erinnerung über den ganzen Bildschirm mit Verwerfen und einstellbarem Schlummern."
     ],
     "files": {
       "windows": {
-        "sha256": "f6e787c2b98f21ca64efe232c948d4e50e688dafd9f9a2e45b9945502fdfe284",
-        "bytes": 264332080,
+        "sha256": "584c78de97b0b8538db2f49dcaa13dbcb10750ad4ab80b992af7818147158ecb",
+        "bytes": 264347008,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 415,
-            "file": "Sonora-1.5.8-415-windows-x64.zip",
-            "bytes": 264332080,
-            "sha256": "f6e787c2b98f21ca64efe232c948d4e50e688dafd9f9a2e45b9945502fdfe284"
+            "build": 418,
+            "file": "Sonora-1.5.8-418-windows-x64.zip",
+            "bytes": 264347008,
+            "sha256": "584c78de97b0b8538db2f49dcaa13dbcb10750ad4ab80b992af7818147158ecb"
           },
-          "signature": "aymod7+0tyE5sg+/tKVkC1yuQRsFfZGB+vJ6TlU+DMUgFzGtQFzOhcnFpMozryJMBHZhPUhr01/svzsdOEwrAQ=="
+          "signature": "Ng8sgdtxQ2vY0FTlKUKnUppRFmek1+vDoOcPKmhWHXy724tPMcKGe9eR+Ov0Pb6aCAI8uGE2l8nGL2Hlx+EWAg=="
         }
       }
     }
   },
-  "signature": "BAOZ/jpD3hURKGBDPcEEdZ8hUqYtR9OGLdg1mq6koMwZhucmQ/xRVl4RBgSWfb0pLV/Uk9v8wcP0Untc/RoEAw=="
+  "signature": "YX3OshW63d6iBqWKeOvyq8nPZyw4VJlBOmZtW17DSk8NZrBUSzzKgvNV5qHnicBjTQ2DGF7AzrlXmNeWarKTCQ=="
 }
