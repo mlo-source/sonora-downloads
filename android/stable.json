@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 427,
+    "build": 428,
     "minimum": 0,
     "notes": [
+      "Du bleibst angemeldet, auch wenn du wochenlang nur offline hörst. Deine Musik bleibt da.",
       "Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.",
-      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.",
-      "Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus."
+      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen."
     ],
     "files": {
       "android": {
-        "sha256": "aa44584e2ce559364c45c3b58d823d93d2c7389bb40da4fc20630ca83ab47ba6",
-        "bytes": 49137316
+        "sha256": "8ef9473508eadcf16d606211351fccfa34d2232e056dabb1362675c8086aa4ea",
+        "bytes": 49137548
       }
     }
   },
-  "signature": "o/3erhcvGWbs2jnYlQQGRZG8WDbMBSxT1N1j+5PVUB8eiDQBzbnGO9mukWCDRNuZIjhpOJE+UQaCeJ6z810vBw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":427,\"minimum\":0,\"notes\":[\"Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.\",\"Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.\",\"Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus.\"],\"files\":{\"android\":{\"sha256\":\"aa44584e2ce559364c45c3b58d823d93d2c7389bb40da4fc20630ca83ab47ba6\",\"bytes\":49137316}}}"
+  "signature": "pnu9yQDoFep42qYVw3pqWq18FlGnFaWrakV1nMm1wghHDRPvc1hqVnIfl8TMSEDLlyCahX6HVSVeHrPoPCgQCg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":428,\"minimum\":0,\"notes\":[\"Du bleibst angemeldet, auch wenn du wochenlang nur offline hörst. Deine Musik bleibt da.\",\"Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.\",\"Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.\"],\"files\":{\"android\":{\"sha256\":\"8ef9473508eadcf16d606211351fccfa34d2232e056dabb1362675c8086aa4ea\",\"bytes\":49137548}}}"
 }
