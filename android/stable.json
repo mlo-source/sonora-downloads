@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 425,
+    "build": 427,
     "minimum": 0,
     "notes": [
-      "Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.",
-      "Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.",
-      "Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender."
+      "Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.",
+      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.",
+      "Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus."
     ],
     "files": {
       "android": {
-        "sha256": "5fab87df476621a54aac569daa28abdcb0c71aa3eb3231b60b624c34fc9a961a",
-        "bytes": 49106759
+        "sha256": "aa44584e2ce559364c45c3b58d823d93d2c7389bb40da4fc20630ca83ab47ba6",
+        "bytes": 49137316
       }
     }
   },
-  "signature": "TDFtF+EmwdPhe1D+KWqxEI4+vQpQppW+lcUSxXdQ2q4+waxveNvwXIVAN2plFOhQ6IU6yTL7CjhvYmNSgIozBA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":425,\"minimum\":0,\"notes\":[\"Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.\",\"Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.\",\"Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender.\"],\"files\":{\"android\":{\"sha256\":\"5fab87df476621a54aac569daa28abdcb0c71aa3eb3231b60b624c34fc9a961a\",\"bytes\":49106759}}}"
+  "signature": "o/3erhcvGWbs2jnYlQQGRZG8WDbMBSxT1N1j+5PVUB8eiDQBzbnGO9mukWCDRNuZIjhpOJE+UQaCeJ6z810vBw==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":427,\"minimum\":0,\"notes\":[\"Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.\",\"Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.\",\"Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus.\"],\"files\":{\"android\":{\"sha256\":\"aa44584e2ce559364c45c3b58d823d93d2c7389bb40da4fc20630ca83ab47ba6\",\"bytes\":49137316}}}"
 }
