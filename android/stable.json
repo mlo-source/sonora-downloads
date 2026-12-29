@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 420,
+    "build": 425,
     "minimum": 0,
     "notes": [
-      "Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.",
-      "Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.",
-      "Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht."
+      "Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.",
+      "Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.",
+      "Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender."
     ],
     "files": {
       "android": {
-        "sha256": "8168af50ebd36732a46c4dd017b6784fc14d90cdc385c3ab4497811898b3cb10",
-        "bytes": 49083365
+        "sha256": "5fab87df476621a54aac569daa28abdcb0c71aa3eb3231b60b624c34fc9a961a",
+        "bytes": 49106759
       }
     }
   },
-  "signature": "9/bwv0Xi210zok2+PurNZIrcaWnmMf3zZNqSqxEKxjlp5MnoOzk1hmHUFXPR5BOMUVqOsc/6ldxHl83XCrz9DQ==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":420,\"minimum\":0,\"notes\":[\"Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.\",\"Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.\",\"Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht.\"],\"files\":{\"android\":{\"sha256\":\"8168af50ebd36732a46c4dd017b6784fc14d90cdc385c3ab4497811898b3cb10\",\"bytes\":49083365}}}"
+  "signature": "TDFtF+EmwdPhe1D+KWqxEI4+vQpQppW+lcUSxXdQ2q4+waxveNvwXIVAN2plFOhQ6IU6yTL7CjhvYmNSgIozBA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":425,\"minimum\":0,\"notes\":[\"Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.\",\"Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.\",\"Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender.\"],\"files\":{\"android\":{\"sha256\":\"5fab87df476621a54aac569daa28abdcb0c71aa3eb3231b60b624c34fc9a961a\",\"bytes\":49106759}}}"
 }
