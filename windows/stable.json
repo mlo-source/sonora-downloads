@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 425,
+    "build": 427,
     "minimum": 0,
     "notes": [
-      "Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.",
-      "Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.",
-      "Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender."
+      "Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.",
+      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.",
+      "Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus."
     ],
     "files": {
       "windows": {
-        "sha256": "ac704aa7d73b00753e8090848a093ad785a5f1816dc4f2494b35f2c87b6dc606",
-        "bytes": 264375529,
+        "sha256": "faa6c3606d128c2dfe53980a7b5c6758af08a21fbb2b09a4112b599964cb1271",
+        "bytes": 264406949,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 425,
-            "file": "Sonora-1.5.8-425-windows-x64.zip",
-            "bytes": 264375529,
-            "sha256": "ac704aa7d73b00753e8090848a093ad785a5f1816dc4f2494b35f2c87b6dc606"
+            "build": 427,
+            "file": "Sonora-1.5.8-427-windows-x64.zip",
+            "bytes": 264406949,
+            "sha256": "faa6c3606d128c2dfe53980a7b5c6758af08a21fbb2b09a4112b599964cb1271"
           },
-          "signature": "M+jyi3f6A8pDq7t4tcpDQ4fnXkKYr1PK/WPupx22NBoX5v3d13S0FIbAehW1DE1+RRgd8zzpeBuca6yL9xXrDQ=="
+          "signature": "33LzgtbZvgZm/wOo2bsI8mFnbW/w6XJ3wtwXsW0fOCun7ZQtRKOzgiU6LqsWfzvwpPRQ3Cf89Poy++ykvw9pDw=="
         }
       }
     }
   },
-  "signature": "yBLjyJFb8DF7cWdaqE6Ok7Mnggxf21eRZTdT5yRfK+wPi1qJC4cWq5HWmGBPdoq8vROOWFFls6TPivztdxmnCA=="
+  "signature": "87W7zigYRY49dleSsRaSN+wRrgtCAhD6e2yCnecbK4s0DgcXwNtxQpYlFbN5LO1GxjwL8J+1QgoFQS4pqmrsBQ=="
 }
