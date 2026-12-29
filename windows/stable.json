@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 420,
+    "build": 425,
     "minimum": 0,
     "notes": [
-      "Handy: Cortex versteht dich genauer. Er vergleicht mehrere Varianten deines Satzes und nimmt die passende.",
-      "Handy: Ist dein PC im selben WLAN an, hört er für Cortex mit. Deine Stimme geht nur an deinen eigenen PC.",
-      "Handy: Die Seitenleiste bleibt da, wenn der Bildschirm aus und wieder an geht."
+      "Sehr lange Titel und Mixe laufen jetzt, bis zu zwölf Stunden am Stück. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.",
+      "Reißt die Verbindung kurz ab, spielt der Titel an derselben Stelle weiter.",
+      "Handy: Termine aus Google, Samsung und anderen Kalendern in Sonora ansehen. Einschalten unten im Kalender."
     ],
     "files": {
       "windows": {
-        "sha256": "2912b157dd326e7df7d2978eaf2fa1c099065e07fcead425860c4e82509e2286",
-        "bytes": 264352020,
+        "sha256": "ac704aa7d73b00753e8090848a093ad785a5f1816dc4f2494b35f2c87b6dc606",
+        "bytes": 264375529,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 420,
-            "file": "Sonora-1.5.8-420-windows-x64.zip",
-            "bytes": 264352020,
-            "sha256": "2912b157dd326e7df7d2978eaf2fa1c099065e07fcead425860c4e82509e2286"
+            "build": 425,
+            "file": "Sonora-1.5.8-425-windows-x64.zip",
+            "bytes": 264375529,
+            "sha256": "ac704aa7d73b00753e8090848a093ad785a5f1816dc4f2494b35f2c87b6dc606"
           },
-          "signature": "VKXMYE98Gbg/0k9H6lx85f2qyy/ZSlLQVanEJPdyOeQazQW8GrKl3wwnb25vCZ+Y4Csqi9PM4v0rn11qAlavDg=="
+          "signature": "M+jyi3f6A8pDq7t4tcpDQ4fnXkKYr1PK/WPupx22NBoX5v3d13S0FIbAehW1DE1+RRgd8zzpeBuca6yL9xXrDQ=="
         }
       }
     }
   },
-  "signature": "nvh9oUc27/UJMJt2AlqiRPUJOQidz+DIYvv4vglrNH7KpjBDO5do45QSH2euD/FmIayZmkAo+qp8tCOu5+xUCQ=="
+  "signature": "yBLjyJFb8DF7cWdaqE6Ok7Mnggxf21eRZTdT5yRfK+wPi1qJC4cWq5HWmGBPdoq8vROOWFFls6TPivztdxmnCA=="
 }
