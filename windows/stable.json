@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 427,
+    "build": 434,
     "minimum": 0,
     "notes": [
-      "Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.",
-      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.",
-      "Auch Erinnerungen, Notizen, Listen und Aufgaben löscht Cortex auf Zuruf. Bei Serien fällt auf Wunsch nur ein Tag aus."
+      "Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.",
+      "Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.",
+      "Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song."
     ],
     "files": {
       "windows": {
-        "sha256": "faa6c3606d128c2dfe53980a7b5c6758af08a21fbb2b09a4112b599964cb1271",
-        "bytes": 264406949,
+        "sha256": "61f26d1f541b7f1cda349e3a9cf954bde1a8f37d7d10054921410cd535744373",
+        "bytes": 264484033,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 427,
-            "file": "Sonora-1.5.8-427-windows-x64.zip",
-            "bytes": 264406949,
-            "sha256": "faa6c3606d128c2dfe53980a7b5c6758af08a21fbb2b09a4112b599964cb1271"
+            "build": 434,
+            "file": "Sonora-1.5.8-434-windows-x64.zip",
+            "bytes": 264484033,
+            "sha256": "61f26d1f541b7f1cda349e3a9cf954bde1a8f37d7d10054921410cd535744373"
           },
-          "signature": "33LzgtbZvgZm/wOo2bsI8mFnbW/w6XJ3wtwXsW0fOCun7ZQtRKOzgiU6LqsWfzvwpPRQ3Cf89Poy++ykvw9pDw=="
+          "signature": "xDPLgh6C3YoyxPKh+bw8Rysh9tjG8JSol8cmJj04wXfPWBmuVK390ZMk9bNuGwMttoMAFsJNtFjk14vW2QhYBw=="
         }
       }
     }
   },
-  "signature": "87W7zigYRY49dleSsRaSN+wRrgtCAhD6e2yCnecbK4s0DgcXwNtxQpYlFbN5LO1GxjwL8J+1QgoFQS4pqmrsBQ=="
+  "signature": "Q9dj5Vl2f8f4g0OYhLhsBTfLsuPUcGX/SLhGSVJ3Zl8HdhTLT3FjGFSrCglGWH0zxzp8QFr9Z7ZH6kOVr6xFAg=="
 }
