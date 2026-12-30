@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 434,
+    "build": 439,
     "minimum": 0,
     "notes": [
-      "Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.",
-      "Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.",
-      "Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song."
+      "Cortex beantwortet Fragen aus deinen Notizen, Listen und Terminen, zum Beispiel „Wie viel Miete zahle ich?“ oder „Wann habe ich Physio?“, auch wenn etwas falsch geschrieben ist.",
+      "Cortex findet Lieder auch, wenn ein Wort falsch verstanden wurde, und verwechselt „Stop“ im Titel nicht mehr mit Anhalten.",
+      "„Nein, spiel es ab“ meint jetzt das Lied, das du gerade genannt hast."
     ],
     "files": {
       "windows": {
-        "sha256": "61f26d1f541b7f1cda349e3a9cf954bde1a8f37d7d10054921410cd535744373",
-        "bytes": 264484033,
+        "sha256": "15e89a798c0cba9bbe0d74d44312b07173c12c25e4ce0638ded6ca63a67e02bc",
+        "bytes": 264502687,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 434,
-            "file": "Sonora-1.5.8-434-windows-x64.zip",
-            "bytes": 264484033,
-            "sha256": "61f26d1f541b7f1cda349e3a9cf954bde1a8f37d7d10054921410cd535744373"
+            "build": 439,
+            "file": "Sonora-1.5.8-439-windows-x64.zip",
+            "bytes": 264502687,
+            "sha256": "15e89a798c0cba9bbe0d74d44312b07173c12c25e4ce0638ded6ca63a67e02bc"
           },
-          "signature": "xDPLgh6C3YoyxPKh+bw8Rysh9tjG8JSol8cmJj04wXfPWBmuVK390ZMk9bNuGwMttoMAFsJNtFjk14vW2QhYBw=="
+          "signature": "sz1DEXIOD5emrXDrB9+xaCHteLwv9dHucDRq+UNQTk713qC0zBUOQ1RoEMN1Cg7ahPvkS/NDy3JgxZWPOz3WAg=="
         }
       }
     }
   },
-  "signature": "Q9dj5Vl2f8f4g0OYhLhsBTfLsuPUcGX/SLhGSVJ3Zl8HdhTLT3FjGFSrCglGWH0zxzp8QFr9Z7ZH6kOVr6xFAg=="
+  "signature": "B6pPPFbmPfhJw0q95n0NJ/sXFZU+NT0LZKlPipeiU+/AbqPEnXMjtrhxu8Anb1exEUSu+lqQ9X2/PMn3w6aRCg=="
 }
