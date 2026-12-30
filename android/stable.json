@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 428,
+    "build": 434,
     "minimum": 0,
     "notes": [
-      "Du bleibst angemeldet, auch wenn du wochenlang nur offline hörst. Deine Musik bleibt da.",
-      "Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.",
-      "Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen."
+      "Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.",
+      "Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.",
+      "Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song."
     ],
     "files": {
       "android": {
-        "sha256": "8ef9473508eadcf16d606211351fccfa34d2232e056dabb1362675c8086aa4ea",
-        "bytes": 49137548
+        "sha256": "b7bd967aec02113c8464c4915ff45dda4c29876af1200cc54094849bcbe03cdf",
+        "bytes": 49209737
       }
     }
   },
-  "signature": "pnu9yQDoFep42qYVw3pqWq18FlGnFaWrakV1nMm1wghHDRPvc1hqVnIfl8TMSEDLlyCahX6HVSVeHrPoPCgQCg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":428,\"minimum\":0,\"notes\":[\"Du bleibst angemeldet, auch wenn du wochenlang nur offline hörst. Deine Musik bleibt da.\",\"Cortex erkennt deine Playlists auch ohne das Wort Playlist, höflich gefragt oder leicht verhört. Gemeinsame Playlists kennt er jetzt auch.\",\"Cortex löscht Termine: „Lösch den Termin morgen“, „Lösch das Kino am Samstag“ oder „Lösch alle Termine heute“. Er fragt vorher nach, und du kannst es rückgängig machen.\"],\"files\":{\"android\":{\"sha256\":\"8ef9473508eadcf16d606211351fccfa34d2232e056dabb1362675c8086aa4ea\",\"bytes\":49137548}}}"
+  "signature": "6Ezw4eBbSVJ/ncMlD3tib6ZO99ncuxv2MQdNuUhZbiKFiLY6ZYn1cU09WwSf/5SzKxt8xYfZwRz4e2FmVkhQAg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":434,\"minimum\":0,\"notes\":[\"Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.\",\"Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.\",\"Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song.\"],\"files\":{\"android\":{\"sha256\":\"b7bd967aec02113c8464c4915ff45dda4c29876af1200cc54094849bcbe03cdf\",\"bytes\":49209737}}}"
 }
