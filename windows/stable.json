@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 440,
+    "build": 442,
     "minimum": 0,
     "notes": [
-      "Cortex beantwortet Fragen aus deinen Notizen, Listen und Terminen, zum Beispiel „Wie viel Miete zahle ich?“ oder „Wann habe ich Physio?“, auch wenn etwas falsch geschrieben ist.",
-      "Cortex findet Lieder auch, wenn ein Wort falsch verstanden wurde, und verwechselt „Stop“ im Titel nicht mehr mit Anhalten.",
-      "„Nein, spiel es ab“ meint jetzt das Lied, das du gerade genannt hast."
+      "Übergang repariert: Der laufende Song wird leiser, der nächste gleichzeitig lauter. Die Dauer stellst du selbst ein, bis 6 Sekunden, auch 1,2 oder 1,5. Klappt auch bei Zufallswiedergabe.",
+      "Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.",
+      "Zwischen den Bereichen wechselst du oben mit einem Tipp."
     ],
     "files": {
       "windows": {
-        "sha256": "5aa883093cf7bd899e848271c0d0994639843acd0ff8500d91302e591930aa36",
-        "bytes": 264503036,
+        "sha256": "b99114cbafbe3a20e0ed8d0feeea805d7aa73406b068ce0299b0faff900afc45",
+        "bytes": 264535415,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 440,
-            "file": "Sonora-1.5.8-440-windows-x64.zip",
-            "bytes": 264503036,
-            "sha256": "5aa883093cf7bd899e848271c0d0994639843acd0ff8500d91302e591930aa36"
+            "build": 442,
+            "file": "Sonora-1.5.8-442-windows-x64.zip",
+            "bytes": 264535415,
+            "sha256": "b99114cbafbe3a20e0ed8d0feeea805d7aa73406b068ce0299b0faff900afc45"
           },
-          "signature": "LHx5sQSdFtoE9N10wVUm6NCwU465VxvShQopRhI2L02lFrAk3GhBk1/KVz6LKDRNqBInU+2cQGehO3hEvjbjBQ=="
+          "signature": "DafX9ndICF8d/zCOzUrJrAoC1myyeiMAQuC6oj/hOC/6skM+j0q6NptVyq+qYf1rhlvbrah4X4uOJXEK9wm8Dw=="
         }
       }
     }
   },
-  "signature": "nGsh/8tf4Vhn1VRQXs2w8MsdonbavmAtdb9+r2kOVrjjdOV3qQ/JLAXxBmrJUQpl+bBxm67lvrIhONc7gszAAA=="
+  "signature": "J1pHYWqTXwFy1jK/qdEPDOe03g/f0WTmexV9VEvALNlhJhbP4iNyew5JKYcywq2UdCpTmGM286A4hDtWhkw+Cg=="
 }
