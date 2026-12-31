@@ -3,7 +3,7 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 439,
+    "build": 440,
     "minimum": 0,
     "notes": [
       "Cortex beantwortet Fragen aus deinen Notizen, Listen und Terminen, zum Beispiel „Wie viel Miete zahle ich?“ oder „Wann habe ich Physio?“, auch wenn etwas falsch geschrieben ist.",
@@ -12,8 +12,8 @@
     ],
     "files": {
       "windows": {
-        "sha256": "15e89a798c0cba9bbe0d74d44312b07173c12c25e4ce0638ded6ca63a67e02bc",
-        "bytes": 264502687,
+        "sha256": "5aa883093cf7bd899e848271c0d0994639843acd0ff8500d91302e591930aa36",
+        "bytes": 264503036,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 439,
-            "file": "Sonora-1.5.8-439-windows-x64.zip",
-            "bytes": 264502687,
-            "sha256": "15e89a798c0cba9bbe0d74d44312b07173c12c25e4ce0638ded6ca63a67e02bc"
+            "build": 440,
+            "file": "Sonora-1.5.8-440-windows-x64.zip",
+            "bytes": 264503036,
+            "sha256": "5aa883093cf7bd899e848271c0d0994639843acd0ff8500d91302e591930aa36"
           },
-          "signature": "sz1DEXIOD5emrXDrB9+xaCHteLwv9dHucDRq+UNQTk713qC0zBUOQ1RoEMN1Cg7ahPvkS/NDy3JgxZWPOz3WAg=="
+          "signature": "LHx5sQSdFtoE9N10wVUm6NCwU465VxvShQopRhI2L02lFrAk3GhBk1/KVz6LKDRNqBInU+2cQGehO3hEvjbjBQ=="
         }
       }
     }
   },
-  "signature": "B6pPPFbmPfhJw0q95n0NJ/sXFZU+NT0LZKlPipeiU+/AbqPEnXMjtrhxu8Anb1exEUSu+lqQ9X2/PMn3w6aRCg=="
+  "signature": "nGsh/8tf4Vhn1VRQXs2w8MsdonbavmAtdb9+r2kOVrjjdOV3qQ/JLAXxBmrJUQpl+bBxm67lvrIhONc7gszAAA=="
 }
