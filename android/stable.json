@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 434,
+    "build": 440,
     "minimum": 0,
     "notes": [
-      "Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.",
-      "Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.",
-      "Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song."
+      "Cortex beantwortet Fragen aus deinen Notizen, Listen und Terminen, zum Beispiel „Wie viel Miete zahle ich?“ oder „Wann habe ich Physio?“, auch wenn etwas falsch geschrieben ist.",
+      "Cortex findet Lieder auch, wenn ein Wort falsch verstanden wurde, und verwechselt „Stop“ im Titel nicht mehr mit Anhalten.",
+      "„Nein, spiel es ab“ meint jetzt das Lied, das du gerade genannt hast."
     ],
     "files": {
       "android": {
-        "sha256": "b7bd967aec02113c8464c4915ff45dda4c29876af1200cc54094849bcbe03cdf",
-        "bytes": 49209737
+        "sha256": "9e46f7283676ce64a33913eb53a572fccda710dca0d40249f88a280372906481",
+        "bytes": 49224318
       }
     }
   },
-  "signature": "6Ezw4eBbSVJ/ncMlD3tib6ZO99ncuxv2MQdNuUhZbiKFiLY6ZYn1cU09WwSf/5SzKxt8xYfZwRz4e2FmVkhQAg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":434,\"minimum\":0,\"notes\":[\"Gemeinsame Playlists ohne Warten: Songs und Wünsche kommen an, auch wenn ihr nie gleichzeitig online seid. Ein Handy reicht dafür. Beide brauchen die neue Version.\",\"Gemeinsame Playlists stehen in der Bibliothek neben deinen eigenen. Einen Song legst du jetzt in mehrere Playlists auf einmal, auch direkt aus dem Player.\",\"Zufall mischt die ganze Playlist und beginnt nicht mehr immer mit dem ersten Song.\"],\"files\":{\"android\":{\"sha256\":\"b7bd967aec02113c8464c4915ff45dda4c29876af1200cc54094849bcbe03cdf\",\"bytes\":49209737}}}"
+  "signature": "OYDT48Toh17ezWTU5Br2zhf3gnHqMjmFI+JDsF6GVxtGdDygpTL+ZeAKIIClMqbEThCBQZay5E7EnGeMIyZtDA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":440,\"minimum\":0,\"notes\":[\"Cortex beantwortet Fragen aus deinen Notizen, Listen und Terminen, zum Beispiel „Wie viel Miete zahle ich?“ oder „Wann habe ich Physio?“, auch wenn etwas falsch geschrieben ist.\",\"Cortex findet Lieder auch, wenn ein Wort falsch verstanden wurde, und verwechselt „Stop“ im Titel nicht mehr mit Anhalten.\",\"„Nein, spiel es ab“ meint jetzt das Lied, das du gerade genannt hast.\"],\"files\":{\"android\":{\"sha256\":\"9e46f7283676ce64a33913eb53a572fccda710dca0d40249f88a280372906481\",\"bytes\":49224318}}}"
 }
