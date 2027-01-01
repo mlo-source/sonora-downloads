@@ -3,17 +3,17 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 442,
+    "build": 447,
     "minimum": 0,
     "notes": [
-      "Übergang repariert: Der laufende Song wird leiser, der nächste gleichzeitig lauter. Die Dauer stellst du selbst ein, bis 6 Sekunden, auch 1,2 oder 1,5. Klappt auch bei Zufallswiedergabe.",
-      "Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.",
-      "Zwischen den Bereichen wechselst du oben mit einem Tipp."
+      "Cortex versteht viel mehr Umgangssprache. Ist etwas unklar, schlägt es passende Befehle zum Antippen vor und merkt sich deine Wahl.",
+      "Android: Du kannst Sonora als Assistenten des Handys auswählen (Mehr → Einstellungen, bei der Seitenleiste). Cortex öffnet auch andere Apps und wählt gemerkte Nummern vor.",
+      "Windows: „Öffne Steam“ startet Programme aus dem Startmenü."
     ],
     "files": {
       "windows": {
-        "sha256": "b99114cbafbe3a20e0ed8d0feeea805d7aa73406b068ce0299b0faff900afc45",
-        "bytes": 264535415,
+        "sha256": "b0aa918163cb5c8c19259ec93da58ea1be78f4537c50b1c482c99343e9a2b2c5",
+        "bytes": 264687923,
         "update": {
           "payload": {
             "format": "sonora-update",
@@ -21,15 +21,15 @@
             "dataSchema": 1,
             "platform": "windows-x64",
             "version": "1.5.8",
-            "build": 442,
-            "file": "Sonora-1.5.8-442-windows-x64.zip",
-            "bytes": 264535415,
-            "sha256": "b99114cbafbe3a20e0ed8d0feeea805d7aa73406b068ce0299b0faff900afc45"
+            "build": 447,
+            "file": "Sonora-1.5.8-447-windows-x64.zip",
+            "bytes": 264687923,
+            "sha256": "b0aa918163cb5c8c19259ec93da58ea1be78f4537c50b1c482c99343e9a2b2c5"
           },
-          "signature": "DafX9ndICF8d/zCOzUrJrAoC1myyeiMAQuC6oj/hOC/6skM+j0q6NptVyq+qYf1rhlvbrah4X4uOJXEK9wm8Dw=="
+          "signature": "sfMk7o0udmnK3hPl9rs7QN8MG80zOShuL+az7gk6Jfa1TgOwPc0rXBLzTzQWvBjoDy6i+Y5YnWNvzEW7Ip2XBQ=="
         }
       }
     }
   },
-  "signature": "J1pHYWqTXwFy1jK/qdEPDOe03g/f0WTmexV9VEvALNlhJhbP4iNyew5JKYcywq2UdCpTmGM286A4hDtWhkw+Cg=="
+  "signature": "cqzUjkVlzbVXKgOykDjJq/npNfYMxTcAqkoQVf4rszUE7bUkeI2Dq23gjNhR8T/vUliBF6cwvdYTINElrDigDg=="
 }
