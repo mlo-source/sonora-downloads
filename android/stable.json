@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 442,
+    "build": 443,
     "minimum": 0,
     "notes": [
-      "Übergang repariert: Der laufende Song wird leiser, der nächste gleichzeitig lauter. Die Dauer stellst du selbst ein, bis 6 Sekunden, auch 1,2 oder 1,5. Klappt auch bei Zufallswiedergabe.",
-      "Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.",
-      "Zwischen den Bereichen wechselst du oben mit einem Tipp."
+      "Der Übergang springt nicht mehr: Der nächste Song wird vorab geladen und blendet wirklich über, auch bei Online-Songs, beim Weiterschalten und wenn die Aufnahme in Stille endet.",
+      "Auf dem Handy gibt es den Übergang jetzt auch im Offline-Player und mit Android Auto.",
+      "Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild."
     ],
     "files": {
       "android": {
-        "sha256": "eace16f91794a28150b968392aa2d604ca84946d52747414323b2088060becff",
-        "bytes": 49263353
+        "sha256": "3aed7f40f38c74741fc77f8635097e4983a1fcbfd45b7362f75f8c566d27c267",
+        "bytes": 49267117
       }
     }
   },
-  "signature": "7KtbYgRu5sMbqlY4EiTEw4n7R4/TFmYar6SvBpxKks5RBmCtWxYPybjnXINsjADtu/n6zpUSj5dTBN11k6UPDw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":442,\"minimum\":0,\"notes\":[\"Übergang repariert: Der laufende Song wird leiser, der nächste gleichzeitig lauter. Die Dauer stellst du selbst ein, bis 6 Sekunden, auch 1,2 oder 1,5. Klappt auch bei Zufallswiedergabe.\",\"Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.\",\"Zwischen den Bereichen wechselst du oben mit einem Tipp.\"],\"files\":{\"android\":{\"sha256\":\"eace16f91794a28150b968392aa2d604ca84946d52747414323b2088060becff\",\"bytes\":49263353}}}"
+  "signature": "rYNp+GSCQ1oZE2L76TwVqR3G2F8fvBTiDWWgSelcmkIbUojRHFaK1y+oNBreYPRt21OHih59LSILCNhRt+FlDg==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":443,\"minimum\":0,\"notes\":[\"Der Übergang springt nicht mehr: Der nächste Song wird vorab geladen und blendet wirklich über, auch bei Online-Songs, beim Weiterschalten und wenn die Aufnahme in Stille endet.\",\"Auf dem Handy gibt es den Übergang jetzt auch im Offline-Player und mit Android Auto.\",\"Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.\"],\"files\":{\"android\":{\"sha256\":\"3aed7f40f38c74741fc77f8635097e4983a1fcbfd45b7362f75f8c566d27c267\",\"bytes\":49267117}}}"
 }
