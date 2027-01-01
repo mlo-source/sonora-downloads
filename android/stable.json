@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 443,
+    "build": 447,
     "minimum": 0,
     "notes": [
-      "Der Übergang springt nicht mehr: Der nächste Song wird vorab geladen und blendet wirklich über, auch bei Online-Songs, beim Weiterschalten und wenn die Aufnahme in Stille endet.",
-      "Auf dem Handy gibt es den Übergang jetzt auch im Offline-Player und mit Android Auto.",
-      "Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild."
+      "Cortex versteht viel mehr Umgangssprache. Ist etwas unklar, schlägt es passende Befehle zum Antippen vor und merkt sich deine Wahl.",
+      "Android: Du kannst Sonora als Assistenten des Handys auswählen (Mehr → Einstellungen, bei der Seitenleiste). Cortex öffnet auch andere Apps und wählt gemerkte Nummern vor.",
+      "Windows: „Öffne Steam“ startet Programme aus dem Startmenü."
     ],
     "files": {
       "android": {
-        "sha256": "3aed7f40f38c74741fc77f8635097e4983a1fcbfd45b7362f75f8c566d27c267",
-        "bytes": 49267117
+        "sha256": "37aff87ccb369773b857f355820d5067045b2d00c9cd2e74cc888ef68018faef",
+        "bytes": 49415712
       }
     }
   },
-  "signature": "rYNp+GSCQ1oZE2L76TwVqR3G2F8fvBTiDWWgSelcmkIbUojRHFaK1y+oNBreYPRt21OHih59LSILCNhRt+FlDg==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":443,\"minimum\":0,\"notes\":[\"Der Übergang springt nicht mehr: Der nächste Song wird vorab geladen und blendet wirklich über, auch bei Online-Songs, beim Weiterschalten und wenn die Aufnahme in Stille endet.\",\"Auf dem Handy gibt es den Übergang jetzt auch im Offline-Player und mit Android Auto.\",\"Musik-Kompass, Hörstatistiken, Monatsrückblick und alle weiteren Musikbereiche sind neu gestaltet: deine Hörzeit als Blüte, der Monat als Garten, jede Seite im Vollbild.\"],\"files\":{\"android\":{\"sha256\":\"3aed7f40f38c74741fc77f8635097e4983a1fcbfd45b7362f75f8c566d27c267\",\"bytes\":49267117}}}"
+  "signature": "uj17kro4fRlZXLQQJScogGYaLnvdbhHvDj1NkT0lGnlS/rpdU0gZd/xFQ8cPALUhpgMd31x0g7v4zPE14Ec7Cw==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":447,\"minimum\":0,\"notes\":[\"Cortex versteht viel mehr Umgangssprache. Ist etwas unklar, schlägt es passende Befehle zum Antippen vor und merkt sich deine Wahl.\",\"Android: Du kannst Sonora als Assistenten des Handys auswählen (Mehr → Einstellungen, bei der Seitenleiste). Cortex öffnet auch andere Apps und wählt gemerkte Nummern vor.\",\"Windows: „Öffne Steam“ startet Programme aus dem Startmenü.\"],\"files\":{\"android\":{\"sha256\":\"37aff87ccb369773b857f355820d5067045b2d00c9cd2e74cc888ef68018faef\",\"bytes\":49415712}}}"
 }
