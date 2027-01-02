@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 447,
+    "build": 456,
     "minimum": 0,
     "notes": [
-      "Cortex versteht viel mehr Umgangssprache. Ist etwas unklar, schlägt es passende Befehle zum Antippen vor und merkt sich deine Wahl.",
-      "Android: Du kannst Sonora als Assistenten des Handys auswählen (Mehr → Einstellungen, bei der Seitenleiste). Cortex öffnet auch andere Apps und wählt gemerkte Nummern vor.",
-      "Windows: „Öffne Steam“ startet Programme aus dem Startmenü."
+      "Cortex prüft jetzt jeden Satz, bevor er handelt: Passt sein Vorhaben nicht zu dem, was du gesagt hast, sucht er die bessere Bedeutung oder fragt nach.",
+      "Abläufe starten von selbst: „Jeden Tag um 23 Uhr: Ich gehe schlafen“ oder „Wenn ich Kopfhörer anschließe, starte Ablauf Sport“.",
+      "Cortex versteht viele Sätze richtig, die vorher etwas Falsches taten, zum Beispiel „Stell den Wecker auf 7“ oder „Mach 10 Prozent leiser“."
     ],
     "files": {
       "android": {
-        "sha256": "37aff87ccb369773b857f355820d5067045b2d00c9cd2e74cc888ef68018faef",
-        "bytes": 49415712
+        "sha256": "de52395003e5ae5a6ba27dd1334e01e108432e931a5f5f742641ecbbad428f5b",
+        "bytes": 49518241
       }
     }
   },
-  "signature": "uj17kro4fRlZXLQQJScogGYaLnvdbhHvDj1NkT0lGnlS/rpdU0gZd/xFQ8cPALUhpgMd31x0g7v4zPE14Ec7Cw==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":447,\"minimum\":0,\"notes\":[\"Cortex versteht viel mehr Umgangssprache. Ist etwas unklar, schlägt es passende Befehle zum Antippen vor und merkt sich deine Wahl.\",\"Android: Du kannst Sonora als Assistenten des Handys auswählen (Mehr → Einstellungen, bei der Seitenleiste). Cortex öffnet auch andere Apps und wählt gemerkte Nummern vor.\",\"Windows: „Öffne Steam“ startet Programme aus dem Startmenü.\"],\"files\":{\"android\":{\"sha256\":\"37aff87ccb369773b857f355820d5067045b2d00c9cd2e74cc888ef68018faef\",\"bytes\":49415712}}}"
+  "signature": "7P7X871PyE7C1DqNMAvA/mMbHEWSlnu5rTfTPuUbatk5KjZSr3hhkY9Nd4eqvPL4s4/nsVKsj7CPvWeiGL1wCA==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":456,\"minimum\":0,\"notes\":[\"Cortex prüft jetzt jeden Satz, bevor er handelt: Passt sein Vorhaben nicht zu dem, was du gesagt hast, sucht er die bessere Bedeutung oder fragt nach.\",\"Abläufe starten von selbst: „Jeden Tag um 23 Uhr: Ich gehe schlafen“ oder „Wenn ich Kopfhörer anschließe, starte Ablauf Sport“.\",\"Cortex versteht viele Sätze richtig, die vorher etwas Falsches taten, zum Beispiel „Stell den Wecker auf 7“ oder „Mach 10 Prozent leiser“.\"],\"files\":{\"android\":{\"sha256\":\"de52395003e5ae5a6ba27dd1334e01e108432e931a5f5f742641ecbbad428f5b\",\"bytes\":49518241}}}"
 }
