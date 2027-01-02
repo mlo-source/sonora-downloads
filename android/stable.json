@@ -3,20 +3,20 @@
     "schema": 1,
     "channel": "stable",
     "version": "1.5.8",
-    "build": 456,
+    "build": 460,
     "minimum": 0,
     "notes": [
-      "Cortex prüft jetzt jeden Satz, bevor er handelt: Passt sein Vorhaben nicht zu dem, was du gesagt hast, sucht er die bessere Bedeutung oder fragt nach.",
-      "Abläufe starten von selbst: „Jeden Tag um 23 Uhr: Ich gehe schlafen“ oder „Wenn ich Kopfhörer anschließe, starte Ablauf Sport“.",
-      "Cortex versteht viele Sätze richtig, die vorher etwas Falsches taten, zum Beispiel „Stell den Wecker auf 7“ oder „Mach 10 Prozent leiser“."
+      "Die Katze ist neu: rundum in 3D mit weichem Fell, in allen vier Farben.",
+      "Sie klettert auf den Kratzbaum, fängt Schmetterlinge, spielt mit Ball und Fisch, rollt sich herum, jagt ihren Schwanz und sitzt als Brötchen da.",
+      "Miauen, Gurren und Schnurren stammen jetzt von echten Katzen. Einschalten kannst du das am PC unter „Katzengeräusche“."
     ],
     "files": {
       "android": {
-        "sha256": "de52395003e5ae5a6ba27dd1334e01e108432e931a5f5f742641ecbbad428f5b",
-        "bytes": 49518241
+        "sha256": "66e26add8373ff15a44ef2c4a6202535f814289c3f8de525056e90a6ce7a9bf0",
+        "bytes": 50132044
       }
     }
   },
-  "signature": "7P7X871PyE7C1DqNMAvA/mMbHEWSlnu5rTfTPuUbatk5KjZSr3hhkY9Nd4eqvPL4s4/nsVKsj7CPvWeiGL1wCA==",
-  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":456,\"minimum\":0,\"notes\":[\"Cortex prüft jetzt jeden Satz, bevor er handelt: Passt sein Vorhaben nicht zu dem, was du gesagt hast, sucht er die bessere Bedeutung oder fragt nach.\",\"Abläufe starten von selbst: „Jeden Tag um 23 Uhr: Ich gehe schlafen“ oder „Wenn ich Kopfhörer anschließe, starte Ablauf Sport“.\",\"Cortex versteht viele Sätze richtig, die vorher etwas Falsches taten, zum Beispiel „Stell den Wecker auf 7“ oder „Mach 10 Prozent leiser“.\"],\"files\":{\"android\":{\"sha256\":\"de52395003e5ae5a6ba27dd1334e01e108432e931a5f5f742641ecbbad428f5b\",\"bytes\":49518241}}}"
+  "signature": "zrRolqSUcSmUZ4/C98Xd/GTyGkn+MeJReHED+GP871uaHZ5qR4mL9EXsH0YSj12Ni1J4NxAiD3+6nFWEirtPCw==",
+  "signedPayload": "{\"schema\":1,\"channel\":\"stable\",\"version\":\"1.5.8\",\"build\":460,\"minimum\":0,\"notes\":[\"Die Katze ist neu: rundum in 3D mit weichem Fell, in allen vier Farben.\",\"Sie klettert auf den Kratzbaum, fängt Schmetterlinge, spielt mit Ball und Fisch, rollt sich herum, jagt ihren Schwanz und sitzt als Brötchen da.\",\"Miauen, Gurren und Schnurren stammen jetzt von echten Katzen. Einschalten kannst du das am PC unter „Katzengeräusche“.\"],\"files\":{\"android\":{\"sha256\":\"66e26add8373ff15a44ef2c4a6202535f814289c3f8de525056e90a6ce7a9bf0\",\"bytes\":50132044}}}"
 }
